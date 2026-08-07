@@ -1,0 +1,2353 @@
+roll_number,subject_name,test_name,score,max_score,test_date
+R05001,Mathematics,Unit Test 1,53.3,100,2026-01-20
+R05001,Mathematics,Unit Test 2,65.3,100,2026-03-15
+R05001,Mathematics,Midterm,60.5,100,2026-06-10
+R05001,Mathematics,Final Exam,58.9,100,2026-09-25
+R05001,Science,Unit Test 1,57.7,100,2026-01-20
+R05001,Science,Unit Test 2,61.5,100,2026-03-15
+R05001,Science,Midterm,65.2,100,2026-06-10
+R05001,Science,Final Exam,58.7,100,2026-09-25
+R05001,English,Unit Test 1,69.3,100,2026-01-20
+R05001,English,Unit Test 2,72.3,100,2026-03-15
+R05001,English,Midterm,57.0,100,2026-06-10
+R05001,English,Final Exam,56.7,100,2026-09-25
+R05001,History,Unit Test 1,40.5,100,2026-01-20
+R05001,History,Unit Test 2,48.0,100,2026-03-15
+R05001,History,Midterm,40.6,100,2026-06-10
+R05001,History,Final Exam,36.3,100,2026-09-25
+R05002,Mathematics,Unit Test 1,73.5,100,2026-01-20
+R05002,Mathematics,Unit Test 2,76.9,100,2026-03-15
+R05002,Mathematics,Midterm,76.8,100,2026-06-10
+R05002,Mathematics,Final Exam,76.9,100,2026-09-25
+R05002,Science,Unit Test 1,79.1,100,2026-01-20
+R05002,Science,Unit Test 2,84.6,100,2026-03-15
+R05002,Science,Midterm,85.9,100,2026-06-10
+R05002,Science,Final Exam,75.3,100,2026-09-25
+R05002,English,Unit Test 1,75.8,100,2026-01-20
+R05002,English,Unit Test 2,76.0,100,2026-03-15
+R05002,English,Midterm,75.5,100,2026-06-10
+R05002,English,Final Exam,86.5,100,2026-09-25
+R05002,History,Unit Test 1,60.0,100,2026-01-20
+R05002,History,Unit Test 2,50.6,100,2026-03-15
+R05002,History,Midterm,64.2,100,2026-06-10
+R05002,History,Final Exam,64.1,100,2026-09-25
+R05003,Mathematics,Unit Test 1,42.2,100,2026-01-20
+R05003,Mathematics,Unit Test 2,29.1,100,2026-03-15
+R05003,Mathematics,Midterm,38.8,100,2026-06-10
+R05003,Mathematics,Final Exam,42.9,100,2026-09-25
+R05003,Science,Unit Test 1,39.7,100,2026-01-20
+R05003,Science,Unit Test 2,33.7,100,2026-03-15
+R05003,Science,Midterm,43.5,100,2026-06-10
+R05003,Science,Final Exam,38.9,100,2026-09-25
+R05003,English,Unit Test 1,42.9,100,2026-01-20
+R05003,English,Unit Test 2,50.4,100,2026-03-15
+R05003,English,Midterm,44.4,100,2026-06-10
+R05003,English,Final Exam,45.9,100,2026-09-25
+R05003,History,Unit Test 1,11.6,100,2026-01-20
+R05003,History,Unit Test 2,13.8,100,2026-03-15
+R05003,History,Midterm,15.1,100,2026-06-10
+R05003,History,Final Exam,10.9,100,2026-09-25
+R05004,Mathematics,Unit Test 1,38.9,100,2026-01-20
+R05004,Mathematics,Unit Test 2,38.3,100,2026-03-15
+R05004,Mathematics,Midterm,48.8,100,2026-06-10
+R05004,Mathematics,Final Exam,38.2,100,2026-09-25
+R05004,Science,Unit Test 1,37.6,100,2026-01-20
+R05004,Science,Unit Test 2,51.2,100,2026-03-15
+R05004,Science,Midterm,40.5,100,2026-06-10
+R05004,Science,Final Exam,40.0,100,2026-09-25
+R05004,English,Unit Test 1,44.4,100,2026-01-20
+R05004,English,Unit Test 2,40.4,100,2026-03-15
+R05004,English,Midterm,43.5,100,2026-06-10
+R05004,English,Final Exam,49.6,100,2026-09-25
+R05004,History,Unit Test 1,19.0,100,2026-01-20
+R05004,History,Unit Test 2,27.5,100,2026-03-15
+R05004,History,Midterm,16.5,100,2026-06-10
+R05004,History,Final Exam,28.1,100,2026-09-25
+R05005,Mathematics,Unit Test 1,82.9,100,2026-01-20
+R05005,Mathematics,Unit Test 2,90.0,100,2026-03-15
+R05005,Mathematics,Midterm,86.9,100,2026-06-10
+R05005,Mathematics,Final Exam,85.4,100,2026-09-25
+R05005,Science,Unit Test 1,94.7,100,2026-01-20
+R05005,Science,Unit Test 2,86.0,100,2026-03-15
+R05005,Science,Midterm,99.9,100,2026-06-10
+R05005,Science,Final Exam,98.3,100,2026-09-25
+R05005,English,Unit Test 1,89.1,100,2026-01-20
+R05005,English,Unit Test 2,100,100,2026-03-15
+R05005,English,Midterm,99.2,100,2026-06-10
+R05005,English,Final Exam,96.2,100,2026-09-25
+R05005,History,Unit Test 1,74.8,100,2026-01-20
+R05005,History,Unit Test 2,74.1,100,2026-03-15
+R05005,History,Midterm,70.5,100,2026-06-10
+R05005,History,Final Exam,67.2,100,2026-09-25
+R05006,Mathematics,Unit Test 1,35.5,100,2026-01-20
+R05006,Mathematics,Unit Test 2,27.9,100,2026-03-15
+R05006,Mathematics,Midterm,38.8,100,2026-06-10
+R05006,Mathematics,Final Exam,37.0,100,2026-09-25
+R05006,Science,Unit Test 1,37.8,100,2026-01-20
+R05006,Science,Unit Test 2,36.4,100,2026-03-15
+R05006,Science,Midterm,40.8,100,2026-06-10
+R05006,Science,Final Exam,37.7,100,2026-09-25
+R05006,English,Unit Test 1,46.1,100,2026-01-20
+R05006,English,Unit Test 2,43.6,100,2026-03-15
+R05006,English,Midterm,40.7,100,2026-06-10
+R05006,English,Final Exam,44.6,100,2026-09-25
+R05006,History,Unit Test 1,7.8,100,2026-01-20
+R05006,History,Unit Test 2,18.6,100,2026-03-15
+R05006,History,Midterm,20.3,100,2026-06-10
+R05006,History,Final Exam,18.9,100,2026-09-25
+R05007,Mathematics,Unit Test 1,73.0,100,2026-01-20
+R05007,Mathematics,Unit Test 2,68.0,100,2026-03-15
+R05007,Mathematics,Midterm,59.0,100,2026-06-10
+R05007,Mathematics,Final Exam,58.3,100,2026-09-25
+R05007,Science,Unit Test 1,71.9,100,2026-01-20
+R05007,Science,Unit Test 2,77.0,100,2026-03-15
+R05007,Science,Midterm,67.7,100,2026-06-10
+R05007,Science,Final Exam,68.9,100,2026-09-25
+R05007,English,Unit Test 1,64.5,100,2026-01-20
+R05007,English,Unit Test 2,64.0,100,2026-03-15
+R05007,English,Midterm,72.2,100,2026-06-10
+R05007,English,Final Exam,67.6,100,2026-09-25
+R05007,History,Unit Test 1,43.9,100,2026-01-20
+R05007,History,Unit Test 2,47.0,100,2026-03-15
+R05007,History,Midterm,40.8,100,2026-06-10
+R05007,History,Final Exam,54.6,100,2026-09-25
+R05008,Mathematics,Unit Test 1,64.9,100,2026-01-20
+R05008,Mathematics,Unit Test 2,52.0,100,2026-03-15
+R05008,Mathematics,Midterm,58.9,100,2026-06-10
+R05008,Mathematics,Final Exam,62.5,100,2026-09-25
+R05008,Science,Unit Test 1,62.1,100,2026-01-20
+R05008,Science,Unit Test 2,67.5,100,2026-03-15
+R05008,Science,Midterm,68.1,100,2026-06-10
+R05008,Science,Final Exam,58.3,100,2026-09-25
+R05008,English,Unit Test 1,68.6,100,2026-01-20
+R05008,English,Unit Test 2,60.2,100,2026-03-15
+R05008,English,Midterm,66.9,100,2026-06-10
+R05008,English,Final Exam,63.9,100,2026-09-25
+R05008,History,Unit Test 1,46.1,100,2026-01-20
+R05008,History,Unit Test 2,33.8,100,2026-03-15
+R05008,History,Midterm,47.1,100,2026-06-10
+R05008,History,Final Exam,37.1,100,2026-09-25
+R05009,Mathematics,Unit Test 1,62.1,100,2026-01-20
+R05009,Mathematics,Unit Test 2,71.5,100,2026-03-15
+R05009,Mathematics,Midterm,64.6,100,2026-06-10
+R05009,Mathematics,Final Exam,71.0,100,2026-09-25
+R05009,Science,Unit Test 1,70.7,100,2026-01-20
+R05009,Science,Unit Test 2,75.8,100,2026-03-15
+R05009,Science,Midterm,76.5,100,2026-06-10
+R05009,Science,Final Exam,75.3,100,2026-09-25
+R05009,English,Unit Test 1,69.5,100,2026-01-20
+R05009,English,Unit Test 2,75.1,100,2026-03-15
+R05009,English,Midterm,75.2,100,2026-06-10
+R05009,English,Final Exam,82.9,100,2026-09-25
+R05009,History,Unit Test 1,45.0,100,2026-01-20
+R05009,History,Unit Test 2,46.9,100,2026-03-15
+R05009,History,Midterm,51.2,100,2026-06-10
+R05009,History,Final Exam,54.7,100,2026-09-25
+R05010,Mathematics,Unit Test 1,63.4,100,2026-01-20
+R05010,Mathematics,Unit Test 2,66.3,100,2026-03-15
+R05010,Mathematics,Midterm,71.1,100,2026-06-10
+R05010,Mathematics,Final Exam,74.8,100,2026-09-25
+R05010,Science,Unit Test 1,71.6,100,2026-01-20
+R05010,Science,Unit Test 2,67.8,100,2026-03-15
+R05010,Science,Midterm,64.2,100,2026-06-10
+R05010,Science,Final Exam,70.4,100,2026-09-25
+R05010,English,Unit Test 1,69.5,100,2026-01-20
+R05010,English,Unit Test 2,66.1,100,2026-03-15
+R05010,English,Midterm,73.0,100,2026-06-10
+R05010,English,Final Exam,80.8,100,2026-09-25
+R05010,History,Unit Test 1,56.8,100,2026-01-20
+R05010,History,Unit Test 2,47.0,100,2026-03-15
+R05010,History,Midterm,55.5,100,2026-06-10
+R05010,History,Final Exam,55.7,100,2026-09-25
+R05011,Mathematics,Unit Test 1,59.2,100,2026-01-20
+R05011,Mathematics,Unit Test 2,59.4,100,2026-03-15
+R05011,Mathematics,Midterm,69.9,100,2026-06-10
+R05011,Mathematics,Final Exam,62.2,100,2026-09-25
+R05011,Science,Unit Test 1,67.7,100,2026-01-20
+R05011,Science,Unit Test 2,71.6,100,2026-03-15
+R05011,Science,Midterm,72.1,100,2026-06-10
+R05011,Science,Final Exam,66.4,100,2026-09-25
+R05011,English,Unit Test 1,65.8,100,2026-01-20
+R05011,English,Unit Test 2,69.8,100,2026-03-15
+R05011,English,Midterm,71.9,100,2026-06-10
+R05011,English,Final Exam,78.0,100,2026-09-25
+R05011,History,Unit Test 1,46.3,100,2026-01-20
+R05011,History,Unit Test 2,42.5,100,2026-03-15
+R05011,History,Midterm,55.2,100,2026-06-10
+R05011,History,Final Exam,50.9,100,2026-09-25
+R05012,Mathematics,Unit Test 1,57.5,100,2026-01-20
+R05012,Mathematics,Unit Test 2,62.7,100,2026-03-15
+R05012,Mathematics,Midterm,57.7,100,2026-06-10
+R05012,Mathematics,Final Exam,57.1,100,2026-09-25
+R05012,Science,Unit Test 1,57.0,100,2026-01-20
+R05012,Science,Unit Test 2,60.3,100,2026-03-15
+R05012,Science,Midterm,60.2,100,2026-06-10
+R05012,Science,Final Exam,60.5,100,2026-09-25
+R05012,English,Unit Test 1,63.4,100,2026-01-20
+R05012,English,Unit Test 2,72.1,100,2026-03-15
+R05012,English,Midterm,60.2,100,2026-06-10
+R05012,English,Final Exam,57.2,100,2026-09-25
+R05012,History,Unit Test 1,44.9,100,2026-01-20
+R05012,History,Unit Test 2,37.1,100,2026-03-15
+R05012,History,Midterm,34.1,100,2026-06-10
+R05012,History,Final Exam,39.3,100,2026-09-25
+R05013,Mathematics,Unit Test 1,91.4,100,2026-01-20
+R05013,Mathematics,Unit Test 2,78.7,100,2026-03-15
+R05013,Mathematics,Midterm,92.2,100,2026-06-10
+R05013,Mathematics,Final Exam,89.5,100,2026-09-25
+R05013,Science,Unit Test 1,95.1,100,2026-01-20
+R05013,Science,Unit Test 2,85.9,100,2026-03-15
+R05013,Science,Midterm,82.3,100,2026-06-10
+R05013,Science,Final Exam,92.0,100,2026-09-25
+R05013,English,Unit Test 1,93.6,100,2026-01-20
+R05013,English,Unit Test 2,85.8,100,2026-03-15
+R05013,English,Midterm,99.0,100,2026-06-10
+R05013,English,Final Exam,90.4,100,2026-09-25
+R05013,History,Unit Test 1,64.5,100,2026-01-20
+R05013,History,Unit Test 2,71.8,100,2026-03-15
+R05013,History,Midterm,72.0,100,2026-06-10
+R05013,History,Final Exam,66.3,100,2026-09-25
+R05014,Mathematics,Unit Test 1,47.4,100,2026-01-20
+R05014,Mathematics,Unit Test 2,51.1,100,2026-03-15
+R05014,Mathematics,Midterm,35.3,100,2026-06-10
+R05014,Mathematics,Final Exam,34.9,100,2026-09-25
+R05014,Science,Unit Test 1,59.8,100,2026-01-20
+R05014,Science,Unit Test 2,46.1,100,2026-03-15
+R05014,Science,Midterm,34.2,100,2026-06-10
+R05014,Science,Final Exam,39.8,100,2026-09-25
+R05014,English,Unit Test 1,59.5,100,2026-01-20
+R05014,English,Unit Test 2,54.7,100,2026-03-15
+R05014,English,Midterm,37.1,100,2026-06-10
+R05014,English,Final Exam,40.8,100,2026-09-25
+R05014,History,Unit Test 1,36.7,100,2026-01-20
+R05014,History,Unit Test 2,35.5,100,2026-03-15
+R05014,History,Midterm,19.7,100,2026-06-10
+R05014,History,Final Exam,5.6,100,2026-09-25
+R05015,Mathematics,Unit Test 1,61.9,100,2026-01-20
+R05015,Mathematics,Unit Test 2,59.8,100,2026-03-15
+R05015,Mathematics,Midterm,59.3,100,2026-06-10
+R05015,Mathematics,Final Exam,67.1,100,2026-09-25
+R05015,Science,Unit Test 1,69.7,100,2026-01-20
+R05015,Science,Unit Test 2,65.8,100,2026-03-15
+R05015,Science,Midterm,63.1,100,2026-06-10
+R05015,Science,Final Exam,67.0,100,2026-09-25
+R05015,English,Unit Test 1,72.0,100,2026-01-20
+R05015,English,Unit Test 2,63.2,100,2026-03-15
+R05015,English,Midterm,71.5,100,2026-06-10
+R05015,English,Final Exam,62.5,100,2026-09-25
+R05015,History,Unit Test 1,45.3,100,2026-01-20
+R05015,History,Unit Test 2,50.2,100,2026-03-15
+R05015,History,Midterm,46.1,100,2026-06-10
+R05015,History,Final Exam,44.5,100,2026-09-25
+R05016,Mathematics,Unit Test 1,30.5,100,2026-01-20
+R05016,Mathematics,Unit Test 2,37.4,100,2026-03-15
+R05016,Mathematics,Midterm,32.1,100,2026-06-10
+R05016,Mathematics,Final Exam,34.0,100,2026-09-25
+R05016,Science,Unit Test 1,33.1,100,2026-01-20
+R05016,Science,Unit Test 2,32.0,100,2026-03-15
+R05016,Science,Midterm,38.1,100,2026-06-10
+R05016,Science,Final Exam,34.3,100,2026-09-25
+R05016,English,Unit Test 1,37.1,100,2026-01-20
+R05016,English,Unit Test 2,44.2,100,2026-03-15
+R05016,English,Midterm,34.5,100,2026-06-10
+R05016,English,Final Exam,31.5,100,2026-09-25
+R05016,History,Unit Test 1,21.1,100,2026-01-20
+R05016,History,Unit Test 2,13.3,100,2026-03-15
+R05016,History,Midterm,19.2,100,2026-06-10
+R05016,History,Final Exam,10.6,100,2026-09-25
+R05017,Mathematics,Unit Test 1,73.9,100,2026-01-20
+R05017,Mathematics,Unit Test 2,81.6,100,2026-03-15
+R05017,Mathematics,Midterm,77.5,100,2026-06-10
+R05017,Mathematics,Final Exam,78.8,100,2026-09-25
+R05017,Science,Unit Test 1,79.3,100,2026-01-20
+R05017,Science,Unit Test 2,84.6,100,2026-03-15
+R05017,Science,Midterm,82.0,100,2026-06-10
+R05017,Science,Final Exam,86.2,100,2026-09-25
+R05017,English,Unit Test 1,89.1,100,2026-01-20
+R05017,English,Unit Test 2,77.0,100,2026-03-15
+R05017,English,Midterm,89.9,100,2026-06-10
+R05017,English,Final Exam,81.7,100,2026-09-25
+R05017,History,Unit Test 1,61.9,100,2026-01-20
+R05017,History,Unit Test 2,58.5,100,2026-03-15
+R05017,History,Midterm,56.6,100,2026-06-10
+R05017,History,Final Exam,64.6,100,2026-09-25
+R05018,Mathematics,Unit Test 1,68.9,100,2026-01-20
+R05018,Mathematics,Unit Test 2,63.4,100,2026-03-15
+R05018,Mathematics,Midterm,78.2,100,2026-06-10
+R05018,Mathematics,Final Exam,91.6,100,2026-09-25
+R05018,Science,Unit Test 1,70.3,100,2026-01-20
+R05018,Science,Unit Test 2,80.9,100,2026-03-15
+R05018,Science,Midterm,83.2,100,2026-06-10
+R05018,Science,Final Exam,84.6,100,2026-09-25
+R05018,English,Unit Test 1,74.3,100,2026-01-20
+R05018,English,Unit Test 2,82.3,100,2026-03-15
+R05018,English,Midterm,85.8,100,2026-06-10
+R05018,English,Final Exam,92.9,100,2026-09-25
+R05018,History,Unit Test 1,42.6,100,2026-01-20
+R05018,History,Unit Test 2,55.9,100,2026-03-15
+R05018,History,Midterm,57.0,100,2026-06-10
+R05018,History,Final Exam,63.8,100,2026-09-25
+R05019,Mathematics,Unit Test 1,45.4,100,2026-01-20
+R05019,Mathematics,Unit Test 2,31.6,100,2026-03-15
+R05019,Mathematics,Midterm,43.1,100,2026-06-10
+R05019,Mathematics,Final Exam,41.1,100,2026-09-25
+R05019,Science,Unit Test 1,47.4,100,2026-01-20
+R05019,Science,Unit Test 2,48.2,100,2026-03-15
+R05019,Science,Midterm,35.2,100,2026-06-10
+R05019,Science,Final Exam,46.3,100,2026-09-25
+R05019,English,Unit Test 1,35.9,100,2026-01-20
+R05019,English,Unit Test 2,37.9,100,2026-03-15
+R05019,English,Midterm,45.0,100,2026-06-10
+R05019,English,Final Exam,36.5,100,2026-09-25
+R05019,History,Unit Test 1,23.3,100,2026-01-20
+R05019,History,Unit Test 2,27.3,100,2026-03-15
+R05019,History,Midterm,21.9,100,2026-06-10
+R05019,History,Final Exam,20.3,100,2026-09-25
+R05020,Mathematics,Unit Test 1,73.7,100,2026-01-20
+R05020,Mathematics,Unit Test 2,78.9,100,2026-03-15
+R05020,Mathematics,Midterm,68.3,100,2026-06-10
+R05020,Mathematics,Final Exam,71.5,100,2026-09-25
+R05020,Science,Unit Test 1,85.8,100,2026-01-20
+R05020,Science,Unit Test 2,73.8,100,2026-03-15
+R05020,Science,Midterm,74.9,100,2026-06-10
+R05020,Science,Final Exam,83.4,100,2026-09-25
+R05020,English,Unit Test 1,72.7,100,2026-01-20
+R05020,English,Unit Test 2,81.3,100,2026-03-15
+R05020,English,Midterm,88.7,100,2026-06-10
+R05020,English,Final Exam,77.2,100,2026-09-25
+R05020,History,Unit Test 1,53.8,100,2026-01-20
+R05020,History,Unit Test 2,62.2,100,2026-03-15
+R05020,History,Midterm,52.6,100,2026-06-10
+R05020,History,Final Exam,57.1,100,2026-09-25
+R05021,Mathematics,Unit Test 1,40.7,100,2026-01-20
+R05021,Mathematics,Unit Test 2,32.4,100,2026-03-15
+R05021,Mathematics,Midterm,38.5,100,2026-06-10
+R05021,Mathematics,Final Exam,42.3,100,2026-09-25
+R05021,Science,Unit Test 1,36.8,100,2026-01-20
+R05021,Science,Unit Test 2,39.0,100,2026-03-15
+R05021,Science,Midterm,50.1,100,2026-06-10
+R05021,Science,Final Exam,46.3,100,2026-09-25
+R05021,English,Unit Test 1,39.2,100,2026-01-20
+R05021,English,Unit Test 2,41.6,100,2026-03-15
+R05021,English,Midterm,44.7,100,2026-06-10
+R05021,English,Final Exam,43.9,100,2026-09-25
+R05021,History,Unit Test 1,21.8,100,2026-01-20
+R05021,History,Unit Test 2,25.1,100,2026-03-15
+R05021,History,Midterm,25.4,100,2026-06-10
+R05021,History,Final Exam,19.7,100,2026-09-25
+R05022,Mathematics,Unit Test 1,86.6,100,2026-01-20
+R05022,Mathematics,Unit Test 2,80.3,100,2026-03-15
+R05022,Mathematics,Midterm,84.9,100,2026-06-10
+R05022,Mathematics,Final Exam,93.8,100,2026-09-25
+R05022,Science,Unit Test 1,85.3,100,2026-01-20
+R05022,Science,Unit Test 2,92.2,100,2026-03-15
+R05022,Science,Midterm,87.4,100,2026-06-10
+R05022,Science,Final Exam,96.5,100,2026-09-25
+R05022,English,Unit Test 1,89.3,100,2026-01-20
+R05022,English,Unit Test 2,93.7,100,2026-03-15
+R05022,English,Midterm,90.5,100,2026-06-10
+R05022,English,Final Exam,100,100,2026-09-25
+R05022,History,Unit Test 1,64.0,100,2026-01-20
+R05022,History,Unit Test 2,72.2,100,2026-03-15
+R05022,History,Midterm,72.0,100,2026-06-10
+R05022,History,Final Exam,76.6,100,2026-09-25
+R05023,Mathematics,Unit Test 1,42.9,100,2026-01-20
+R05023,Mathematics,Unit Test 2,49.7,100,2026-03-15
+R05023,Mathematics,Midterm,36.0,100,2026-06-10
+R05023,Mathematics,Final Exam,44.6,100,2026-09-25
+R05023,Science,Unit Test 1,53.9,100,2026-01-20
+R05023,Science,Unit Test 2,40.0,100,2026-03-15
+R05023,Science,Midterm,39.5,100,2026-06-10
+R05023,Science,Final Exam,48.6,100,2026-09-25
+R05023,English,Unit Test 1,47.8,100,2026-01-20
+R05023,English,Unit Test 2,52.5,100,2026-03-15
+R05023,English,Midterm,44.0,100,2026-06-10
+R05023,English,Final Exam,48.3,100,2026-09-25
+R05023,History,Unit Test 1,28.5,100,2026-01-20
+R05023,History,Unit Test 2,22.1,100,2026-03-15
+R05023,History,Midterm,18.9,100,2026-06-10
+R05023,History,Final Exam,18.4,100,2026-09-25
+R05024,Mathematics,Unit Test 1,76.5,100,2026-01-20
+R05024,Mathematics,Unit Test 2,76.9,100,2026-03-15
+R05024,Mathematics,Midterm,84.3,100,2026-06-10
+R05024,Mathematics,Final Exam,82.2,100,2026-09-25
+R05024,Science,Unit Test 1,85.3,100,2026-01-20
+R05024,Science,Unit Test 2,82.8,100,2026-03-15
+R05024,Science,Midterm,89.4,100,2026-06-10
+R05024,Science,Final Exam,91.2,100,2026-09-25
+R05024,English,Unit Test 1,95.6,100,2026-01-20
+R05024,English,Unit Test 2,86.9,100,2026-03-15
+R05024,English,Midterm,81.6,100,2026-06-10
+R05024,English,Final Exam,81.1,100,2026-09-25
+R05024,History,Unit Test 1,57.1,100,2026-01-20
+R05024,History,Unit Test 2,62.5,100,2026-03-15
+R05024,History,Midterm,70.0,100,2026-06-10
+R05024,History,Final Exam,64.8,100,2026-09-25
+R05025,Mathematics,Unit Test 1,37.7,100,2026-01-20
+R05025,Mathematics,Unit Test 2,31.7,100,2026-03-15
+R05025,Mathematics,Midterm,37.9,100,2026-06-10
+R05025,Mathematics,Final Exam,30.5,100,2026-09-25
+R05025,Science,Unit Test 1,42.5,100,2026-01-20
+R05025,Science,Unit Test 2,31.0,100,2026-03-15
+R05025,Science,Midterm,40.9,100,2026-06-10
+R05025,Science,Final Exam,32.7,100,2026-09-25
+R05025,English,Unit Test 1,40.3,100,2026-01-20
+R05025,English,Unit Test 2,38.7,100,2026-03-15
+R05025,English,Midterm,36.8,100,2026-06-10
+R05025,English,Final Exam,43.4,100,2026-09-25
+R05025,History,Unit Test 1,15.2,100,2026-01-20
+R05025,History,Unit Test 2,17.7,100,2026-03-15
+R05025,History,Midterm,11.6,100,2026-06-10
+R05025,History,Final Exam,17.6,100,2026-09-25
+R06001,Mathematics,Unit Test 1,44.6,100,2026-01-20
+R06001,Mathematics,Unit Test 2,44.1,100,2026-03-15
+R06001,Mathematics,Midterm,45.6,100,2026-06-10
+R06001,Mathematics,Final Exam,51.0,100,2026-09-25
+R06001,Science,Unit Test 1,43.1,100,2026-01-20
+R06001,Science,Unit Test 2,45.2,100,2026-03-15
+R06001,Science,Midterm,43.1,100,2026-06-10
+R06001,Science,Final Exam,51.8,100,2026-09-25
+R06001,English,Unit Test 1,49.9,100,2026-01-20
+R06001,English,Unit Test 2,49.5,100,2026-03-15
+R06001,English,Midterm,59.4,100,2026-06-10
+R06001,English,Final Exam,44.8,100,2026-09-25
+R06001,History,Unit Test 1,32.1,100,2026-01-20
+R06001,History,Unit Test 2,31.2,100,2026-03-15
+R06001,History,Midterm,34.9,100,2026-06-10
+R06001,History,Final Exam,24.9,100,2026-09-25
+R06002,Mathematics,Unit Test 1,66.1,100,2026-01-20
+R06002,Mathematics,Unit Test 2,64.1,100,2026-03-15
+R06002,Mathematics,Midterm,67.5,100,2026-06-10
+R06002,Mathematics,Final Exam,69.7,100,2026-09-25
+R06002,Science,Unit Test 1,59.6,100,2026-01-20
+R06002,Science,Unit Test 2,71.8,100,2026-03-15
+R06002,Science,Midterm,60.3,100,2026-06-10
+R06002,Science,Final Exam,70.0,100,2026-09-25
+R06002,English,Unit Test 1,68.0,100,2026-01-20
+R06002,English,Unit Test 2,73.0,100,2026-03-15
+R06002,English,Midterm,73.2,100,2026-06-10
+R06002,English,Final Exam,75.2,100,2026-09-25
+R06002,History,Unit Test 1,49.6,100,2026-01-20
+R06002,History,Unit Test 2,38.7,100,2026-03-15
+R06002,History,Midterm,44.5,100,2026-06-10
+R06002,History,Final Exam,36.7,100,2026-09-25
+R06003,Mathematics,Unit Test 1,84.4,100,2026-01-20
+R06003,Mathematics,Unit Test 2,74.4,100,2026-03-15
+R06003,Mathematics,Midterm,80.6,100,2026-06-10
+R06003,Mathematics,Final Exam,72.0,100,2026-09-25
+R06003,Science,Unit Test 1,77.3,100,2026-01-20
+R06003,Science,Unit Test 2,87.3,100,2026-03-15
+R06003,Science,Midterm,80.9,100,2026-06-10
+R06003,Science,Final Exam,86.1,100,2026-09-25
+R06003,English,Unit Test 1,85.1,100,2026-01-20
+R06003,English,Unit Test 2,83.7,100,2026-03-15
+R06003,English,Midterm,81.8,100,2026-06-10
+R06003,English,Final Exam,78.1,100,2026-09-25
+R06003,History,Unit Test 1,58.1,100,2026-01-20
+R06003,History,Unit Test 2,61.9,100,2026-03-15
+R06003,History,Midterm,59.2,100,2026-06-10
+R06003,History,Final Exam,60.2,100,2026-09-25
+R06004,Mathematics,Unit Test 1,47.2,100,2026-01-20
+R06004,Mathematics,Unit Test 2,51.4,100,2026-03-15
+R06004,Mathematics,Midterm,46.3,100,2026-06-10
+R06004,Mathematics,Final Exam,45.7,100,2026-09-25
+R06004,Science,Unit Test 1,58.6,100,2026-01-20
+R06004,Science,Unit Test 2,51.9,100,2026-03-15
+R06004,Science,Midterm,55.3,100,2026-06-10
+R06004,Science,Final Exam,64.4,100,2026-09-25
+R06004,English,Unit Test 1,66.1,100,2026-01-20
+R06004,English,Unit Test 2,53.4,100,2026-03-15
+R06004,English,Midterm,52.7,100,2026-06-10
+R06004,English,Final Exam,58.0,100,2026-09-25
+R06004,History,Unit Test 1,40.8,100,2026-01-20
+R06004,History,Unit Test 2,30.3,100,2026-03-15
+R06004,History,Midterm,35.2,100,2026-06-10
+R06004,History,Final Exam,39.0,100,2026-09-25
+R06005,Mathematics,Unit Test 1,69.2,100,2026-01-20
+R06005,Mathematics,Unit Test 2,69.5,100,2026-03-15
+R06005,Mathematics,Midterm,61.7,100,2026-06-10
+R06005,Mathematics,Final Exam,61.5,100,2026-09-25
+R06005,Science,Unit Test 1,65.3,100,2026-01-20
+R06005,Science,Unit Test 2,65.1,100,2026-03-15
+R06005,Science,Midterm,65.2,100,2026-06-10
+R06005,Science,Final Exam,68.1,100,2026-09-25
+R06005,English,Unit Test 1,66.0,100,2026-01-20
+R06005,English,Unit Test 2,66.8,100,2026-03-15
+R06005,English,Midterm,67.5,100,2026-06-10
+R06005,English,Final Exam,77.5,100,2026-09-25
+R06005,History,Unit Test 1,42.0,100,2026-01-20
+R06005,History,Unit Test 2,40.1,100,2026-03-15
+R06005,History,Midterm,43.1,100,2026-06-10
+R06005,History,Final Exam,43.0,100,2026-09-25
+R06006,Mathematics,Unit Test 1,82.0,100,2026-01-20
+R06006,Mathematics,Unit Test 2,83.9,100,2026-03-15
+R06006,Mathematics,Midterm,75.2,100,2026-06-10
+R06006,Mathematics,Final Exam,81.0,100,2026-09-25
+R06006,Science,Unit Test 1,78.1,100,2026-01-20
+R06006,Science,Unit Test 2,77.6,100,2026-03-15
+R06006,Science,Midterm,91.7,100,2026-06-10
+R06006,Science,Final Exam,81.2,100,2026-09-25
+R06006,English,Unit Test 1,86.7,100,2026-01-20
+R06006,English,Unit Test 2,85.5,100,2026-03-15
+R06006,English,Midterm,93.6,100,2026-06-10
+R06006,English,Final Exam,83.3,100,2026-09-25
+R06006,History,Unit Test 1,56.4,100,2026-01-20
+R06006,History,Unit Test 2,65.2,100,2026-03-15
+R06006,History,Midterm,68.8,100,2026-06-10
+R06006,History,Final Exam,58.7,100,2026-09-25
+R06007,Mathematics,Unit Test 1,30.7,100,2026-01-20
+R06007,Mathematics,Unit Test 2,37.7,100,2026-03-15
+R06007,Mathematics,Midterm,32.3,100,2026-06-10
+R06007,Mathematics,Final Exam,39.1,100,2026-09-25
+R06007,Science,Unit Test 1,45.9,100,2026-01-20
+R06007,Science,Unit Test 2,44.1,100,2026-03-15
+R06007,Science,Midterm,33.6,100,2026-06-10
+R06007,Science,Final Exam,43.7,100,2026-09-25
+R06007,English,Unit Test 1,46.8,100,2026-01-20
+R06007,English,Unit Test 2,41.1,100,2026-03-15
+R06007,English,Midterm,36.1,100,2026-06-10
+R06007,English,Final Exam,40.9,100,2026-09-25
+R06007,History,Unit Test 1,12.2,100,2026-01-20
+R06007,History,Unit Test 2,27.5,100,2026-03-15
+R06007,History,Midterm,12.1,100,2026-06-10
+R06007,History,Final Exam,23.2,100,2026-09-25
+R06008,Mathematics,Unit Test 1,82.8,100,2026-01-20
+R06008,Mathematics,Unit Test 2,81.2,100,2026-03-15
+R06008,Mathematics,Midterm,81.3,100,2026-06-10
+R06008,Mathematics,Final Exam,74.7,100,2026-09-25
+R06008,Science,Unit Test 1,78.1,100,2026-01-20
+R06008,Science,Unit Test 2,82.1,100,2026-03-15
+R06008,Science,Midterm,73.4,100,2026-06-10
+R06008,Science,Final Exam,72.7,100,2026-09-25
+R06008,English,Unit Test 1,82.1,100,2026-01-20
+R06008,English,Unit Test 2,81.9,100,2026-03-15
+R06008,English,Midterm,80.7,100,2026-06-10
+R06008,English,Final Exam,86.9,100,2026-09-25
+R06008,History,Unit Test 1,60.8,100,2026-01-20
+R06008,History,Unit Test 2,52.6,100,2026-03-15
+R06008,History,Midterm,58.7,100,2026-06-10
+R06008,History,Final Exam,60.6,100,2026-09-25
+R06009,Mathematics,Unit Test 1,71.5,100,2026-01-20
+R06009,Mathematics,Unit Test 2,77.5,100,2026-03-15
+R06009,Mathematics,Midterm,99.0,100,2026-06-10
+R06009,Mathematics,Final Exam,100,100,2026-09-25
+R06009,Science,Unit Test 1,75.9,100,2026-01-20
+R06009,Science,Unit Test 2,78.0,100,2026-03-15
+R06009,Science,Midterm,99.1,100,2026-06-10
+R06009,Science,Final Exam,100,100,2026-09-25
+R06009,English,Unit Test 1,77.8,100,2026-01-20
+R06009,English,Unit Test 2,79.5,100,2026-03-15
+R06009,English,Midterm,100,100,2026-06-10
+R06009,English,Final Exam,100,100,2026-09-25
+R06009,History,Unit Test 1,57.5,100,2026-01-20
+R06009,History,Unit Test 2,61.4,100,2026-03-15
+R06009,History,Midterm,71.6,100,2026-06-10
+R06009,History,Final Exam,88.2,100,2026-09-25
+R06010,Mathematics,Unit Test 1,70.7,100,2026-01-20
+R06010,Mathematics,Unit Test 2,66.3,100,2026-03-15
+R06010,Mathematics,Midterm,65.6,100,2026-06-10
+R06010,Mathematics,Final Exam,65.2,100,2026-09-25
+R06010,Science,Unit Test 1,77.0,100,2026-01-20
+R06010,Science,Unit Test 2,73.6,100,2026-03-15
+R06010,Science,Midterm,80.1,100,2026-06-10
+R06010,Science,Final Exam,69.8,100,2026-09-25
+R06010,English,Unit Test 1,70.6,100,2026-01-20
+R06010,English,Unit Test 2,72.0,100,2026-03-15
+R06010,English,Midterm,82.7,100,2026-06-10
+R06010,English,Final Exam,76.1,100,2026-09-25
+R06010,History,Unit Test 1,54.9,100,2026-01-20
+R06010,History,Unit Test 2,60.6,100,2026-03-15
+R06010,History,Midterm,57.6,100,2026-06-10
+R06010,History,Final Exam,48.5,100,2026-09-25
+R06011,Mathematics,Unit Test 1,78.0,100,2026-01-20
+R06011,Mathematics,Unit Test 2,75.0,100,2026-03-15
+R06011,Mathematics,Midterm,75.2,100,2026-06-10
+R06011,Mathematics,Final Exam,73.5,100,2026-09-25
+R06011,Science,Unit Test 1,82.6,100,2026-01-20
+R06011,Science,Unit Test 2,88.5,100,2026-03-15
+R06011,Science,Midterm,89.1,100,2026-06-10
+R06011,Science,Final Exam,89.3,100,2026-09-25
+R06011,English,Unit Test 1,83.3,100,2026-01-20
+R06011,English,Unit Test 2,91.9,100,2026-03-15
+R06011,English,Midterm,79.2,100,2026-06-10
+R06011,English,Final Exam,93.1,100,2026-09-25
+R06011,History,Unit Test 1,59.5,100,2026-01-20
+R06011,History,Unit Test 2,64.2,100,2026-03-15
+R06011,History,Midterm,64.6,100,2026-06-10
+R06011,History,Final Exam,55.8,100,2026-09-25
+R06012,Mathematics,Unit Test 1,66.9,100,2026-01-20
+R06012,Mathematics,Unit Test 2,66.5,100,2026-03-15
+R06012,Mathematics,Midterm,69.7,100,2026-06-10
+R06012,Mathematics,Final Exam,65.7,100,2026-09-25
+R06012,Science,Unit Test 1,73.2,100,2026-01-20
+R06012,Science,Unit Test 2,69.4,100,2026-03-15
+R06012,Science,Midterm,69.3,100,2026-06-10
+R06012,Science,Final Exam,62.6,100,2026-09-25
+R06012,English,Unit Test 1,69.0,100,2026-01-20
+R06012,English,Unit Test 2,70.5,100,2026-03-15
+R06012,English,Midterm,62.1,100,2026-06-10
+R06012,English,Final Exam,76.5,100,2026-09-25
+R06012,History,Unit Test 1,40.0,100,2026-01-20
+R06012,History,Unit Test 2,43.2,100,2026-03-15
+R06012,History,Midterm,39.8,100,2026-06-10
+R06012,History,Final Exam,53.0,100,2026-09-25
+R06013,Mathematics,Unit Test 1,86.2,100,2026-01-20
+R06013,Mathematics,Unit Test 2,76.2,100,2026-03-15
+R06013,Mathematics,Midterm,87.3,100,2026-06-10
+R06013,Mathematics,Final Exam,86.6,100,2026-09-25
+R06013,Science,Unit Test 1,87.9,100,2026-01-20
+R06013,Science,Unit Test 2,87.8,100,2026-03-15
+R06013,Science,Midterm,82.3,100,2026-06-10
+R06013,Science,Final Exam,83.4,100,2026-09-25
+R06013,English,Unit Test 1,86.4,100,2026-01-20
+R06013,English,Unit Test 2,92.7,100,2026-03-15
+R06013,English,Midterm,91.6,100,2026-06-10
+R06013,English,Final Exam,89.5,100,2026-09-25
+R06013,History,Unit Test 1,60.1,100,2026-01-20
+R06013,History,Unit Test 2,59.1,100,2026-03-15
+R06013,History,Midterm,61.4,100,2026-06-10
+R06013,History,Final Exam,61.0,100,2026-09-25
+R06014,Mathematics,Unit Test 1,84.1,100,2026-01-20
+R06014,Mathematics,Unit Test 2,78.9,100,2026-03-15
+R06014,Mathematics,Midterm,76.1,100,2026-06-10
+R06014,Mathematics,Final Exam,91.8,100,2026-09-25
+R06014,Science,Unit Test 1,87.5,100,2026-01-20
+R06014,Science,Unit Test 2,87.2,100,2026-03-15
+R06014,Science,Midterm,90.0,100,2026-06-10
+R06014,Science,Final Exam,93.2,100,2026-09-25
+R06014,English,Unit Test 1,95.4,100,2026-01-20
+R06014,English,Unit Test 2,95.0,100,2026-03-15
+R06014,English,Midterm,88.5,100,2026-06-10
+R06014,English,Final Exam,83.1,100,2026-09-25
+R06014,History,Unit Test 1,63.8,100,2026-01-20
+R06014,History,Unit Test 2,63.9,100,2026-03-15
+R06014,History,Midterm,70.9,100,2026-06-10
+R06014,History,Final Exam,66.1,100,2026-09-25
+R06015,Mathematics,Unit Test 1,44.0,100,2026-01-20
+R06015,Mathematics,Unit Test 2,34.1,100,2026-03-15
+R06015,Mathematics,Midterm,35.5,100,2026-06-10
+R06015,Mathematics,Final Exam,48.2,100,2026-09-25
+R06015,Science,Unit Test 1,42.5,100,2026-01-20
+R06015,Science,Unit Test 2,49.0,100,2026-03-15
+R06015,Science,Midterm,38.7,100,2026-06-10
+R06015,Science,Final Exam,49.5,100,2026-09-25
+R06015,English,Unit Test 1,53.8,100,2026-01-20
+R06015,English,Unit Test 2,49.9,100,2026-03-15
+R06015,English,Midterm,52.0,100,2026-06-10
+R06015,English,Final Exam,39.9,100,2026-09-25
+R06015,History,Unit Test 1,16.5,100,2026-01-20
+R06015,History,Unit Test 2,25.3,100,2026-03-15
+R06015,History,Midterm,26.5,100,2026-06-10
+R06015,History,Final Exam,17.2,100,2026-09-25
+R06016,Mathematics,Unit Test 1,36.8,100,2026-01-20
+R06016,Mathematics,Unit Test 2,48.8,100,2026-03-15
+R06016,Mathematics,Midterm,39.3,100,2026-06-10
+R06016,Mathematics,Final Exam,47.6,100,2026-09-25
+R06016,Science,Unit Test 1,51.4,100,2026-01-20
+R06016,Science,Unit Test 2,49.6,100,2026-03-15
+R06016,Science,Midterm,50.2,100,2026-06-10
+R06016,Science,Final Exam,42.2,100,2026-09-25
+R06016,English,Unit Test 1,54.0,100,2026-01-20
+R06016,English,Unit Test 2,50.4,100,2026-03-15
+R06016,English,Midterm,44.7,100,2026-06-10
+R06016,English,Final Exam,45.8,100,2026-09-25
+R06016,History,Unit Test 1,26.5,100,2026-01-20
+R06016,History,Unit Test 2,31.1,100,2026-03-15
+R06016,History,Midterm,24.0,100,2026-06-10
+R06016,History,Final Exam,20.7,100,2026-09-25
+R06017,Mathematics,Unit Test 1,70.5,100,2026-01-20
+R06017,Mathematics,Unit Test 2,62.8,100,2026-03-15
+R06017,Mathematics,Midterm,64.6,100,2026-06-10
+R06017,Mathematics,Final Exam,65.0,100,2026-09-25
+R06017,Science,Unit Test 1,62.9,100,2026-01-20
+R06017,Science,Unit Test 2,65.1,100,2026-03-15
+R06017,Science,Midterm,62.3,100,2026-06-10
+R06017,Science,Final Exam,65.6,100,2026-09-25
+R06017,English,Unit Test 1,71.3,100,2026-01-20
+R06017,English,Unit Test 2,65.6,100,2026-03-15
+R06017,English,Midterm,66.3,100,2026-06-10
+R06017,English,Final Exam,67.1,100,2026-09-25
+R06017,History,Unit Test 1,49.8,100,2026-01-20
+R06017,History,Unit Test 2,41.3,100,2026-03-15
+R06017,History,Midterm,49.4,100,2026-06-10
+R06017,History,Final Exam,37.9,100,2026-09-25
+R06018,Mathematics,Unit Test 1,89.5,100,2026-01-20
+R06018,Mathematics,Unit Test 2,91.2,100,2026-03-15
+R06018,Mathematics,Midterm,83.0,100,2026-06-10
+R06018,Mathematics,Final Exam,84.1,100,2026-09-25
+R06018,Science,Unit Test 1,90.8,100,2026-01-20
+R06018,Science,Unit Test 2,94.1,100,2026-03-15
+R06018,Science,Midterm,83.8,100,2026-06-10
+R06018,Science,Final Exam,88.3,100,2026-09-25
+R06018,English,Unit Test 1,95.5,100,2026-01-20
+R06018,English,Unit Test 2,93.6,100,2026-03-15
+R06018,English,Midterm,87.7,100,2026-06-10
+R06018,English,Final Exam,87.8,100,2026-09-25
+R06018,History,Unit Test 1,63.7,100,2026-01-20
+R06018,History,Unit Test 2,60.1,100,2026-03-15
+R06018,History,Midterm,63.0,100,2026-06-10
+R06018,History,Final Exam,59.1,100,2026-09-25
+R06019,Mathematics,Unit Test 1,73.9,100,2026-01-20
+R06019,Mathematics,Unit Test 2,80.1,100,2026-03-15
+R06019,Mathematics,Midterm,85.6,100,2026-06-10
+R06019,Mathematics,Final Exam,75.0,100,2026-09-25
+R06019,Science,Unit Test 1,82.5,100,2026-01-20
+R06019,Science,Unit Test 2,79.2,100,2026-03-15
+R06019,Science,Midterm,89.7,100,2026-06-10
+R06019,Science,Final Exam,88.2,100,2026-09-25
+R06019,English,Unit Test 1,91.1,100,2026-01-20
+R06019,English,Unit Test 2,90.6,100,2026-03-15
+R06019,English,Midterm,88.0,100,2026-06-10
+R06019,English,Final Exam,88.2,100,2026-09-25
+R06019,History,Unit Test 1,55.8,100,2026-01-20
+R06019,History,Unit Test 2,56.9,100,2026-03-15
+R06019,History,Midterm,62.3,100,2026-06-10
+R06019,History,Final Exam,58.9,100,2026-09-25
+R06020,Mathematics,Unit Test 1,80.5,100,2026-01-20
+R06020,Mathematics,Unit Test 2,67.5,100,2026-03-15
+R06020,Mathematics,Midterm,64.5,100,2026-06-10
+R06020,Mathematics,Final Exam,58.5,100,2026-09-25
+R06020,Science,Unit Test 1,79.4,100,2026-01-20
+R06020,Science,Unit Test 2,71.6,100,2026-03-15
+R06020,Science,Midterm,69.8,100,2026-06-10
+R06020,Science,Final Exam,57.5,100,2026-09-25
+R06020,English,Unit Test 1,89.1,100,2026-01-20
+R06020,English,Unit Test 2,81.2,100,2026-03-15
+R06020,English,Midterm,69.3,100,2026-06-10
+R06020,English,Final Exam,59.5,100,2026-09-25
+R06020,History,Unit Test 1,58.8,100,2026-01-20
+R06020,History,Unit Test 2,54.5,100,2026-03-15
+R06020,History,Midterm,51.9,100,2026-06-10
+R06020,History,Final Exam,33.2,100,2026-09-25
+R06021,Mathematics,Unit Test 1,70.5,100,2026-01-20
+R06021,Mathematics,Unit Test 2,83.1,100,2026-03-15
+R06021,Mathematics,Midterm,81.6,100,2026-06-10
+R06021,Mathematics,Final Exam,77.4,100,2026-09-25
+R06021,Science,Unit Test 1,75.3,100,2026-01-20
+R06021,Science,Unit Test 2,76.5,100,2026-03-15
+R06021,Science,Midterm,84.9,100,2026-06-10
+R06021,Science,Final Exam,78.6,100,2026-09-25
+R06021,English,Unit Test 1,89.2,100,2026-01-20
+R06021,English,Unit Test 2,91.7,100,2026-03-15
+R06021,English,Midterm,77.1,100,2026-06-10
+R06021,English,Final Exam,89.4,100,2026-09-25
+R06021,History,Unit Test 1,66.5,100,2026-01-20
+R06021,History,Unit Test 2,61.7,100,2026-03-15
+R06021,History,Midterm,61.5,100,2026-06-10
+R06021,History,Final Exam,61.9,100,2026-09-25
+R06022,Mathematics,Unit Test 1,42.8,100,2026-01-20
+R06022,Mathematics,Unit Test 2,42.4,100,2026-03-15
+R06022,Mathematics,Midterm,37.2,100,2026-06-10
+R06022,Mathematics,Final Exam,34.5,100,2026-09-25
+R06022,Science,Unit Test 1,39.5,100,2026-01-20
+R06022,Science,Unit Test 2,38.9,100,2026-03-15
+R06022,Science,Midterm,41.5,100,2026-06-10
+R06022,Science,Final Exam,41.1,100,2026-09-25
+R06022,English,Unit Test 1,55.1,100,2026-01-20
+R06022,English,Unit Test 2,42.2,100,2026-03-15
+R06022,English,Midterm,50.3,100,2026-06-10
+R06022,English,Final Exam,51.0,100,2026-09-25
+R06022,History,Unit Test 1,19.7,100,2026-01-20
+R06022,History,Unit Test 2,23.1,100,2026-03-15
+R06022,History,Midterm,24.8,100,2026-06-10
+R06022,History,Final Exam,26.8,100,2026-09-25
+R06023,Mathematics,Unit Test 1,44.4,100,2026-01-20
+R06023,Mathematics,Unit Test 2,40.7,100,2026-03-15
+R06023,Mathematics,Midterm,43.9,100,2026-06-10
+R06023,Mathematics,Final Exam,42.2,100,2026-09-25
+R06023,Science,Unit Test 1,39.1,100,2026-01-20
+R06023,Science,Unit Test 2,48.1,100,2026-03-15
+R06023,Science,Midterm,54.0,100,2026-06-10
+R06023,Science,Final Exam,49.7,100,2026-09-25
+R06023,English,Unit Test 1,47.7,100,2026-01-20
+R06023,English,Unit Test 2,48.7,100,2026-03-15
+R06023,English,Midterm,46.1,100,2026-06-10
+R06023,English,Final Exam,47.1,100,2026-09-25
+R06023,History,Unit Test 1,30.7,100,2026-01-20
+R06023,History,Unit Test 2,17.4,100,2026-03-15
+R06023,History,Midterm,26.6,100,2026-06-10
+R06023,History,Final Exam,18.9,100,2026-09-25
+R06024,Mathematics,Unit Test 1,77.2,100,2026-01-20
+R06024,Mathematics,Unit Test 2,65.5,100,2026-03-15
+R06024,Mathematics,Midterm,71.6,100,2026-06-10
+R06024,Mathematics,Final Exam,63.3,100,2026-09-25
+R06024,Science,Unit Test 1,79.5,100,2026-01-20
+R06024,Science,Unit Test 2,80.1,100,2026-03-15
+R06024,Science,Midterm,80.4,100,2026-06-10
+R06024,Science,Final Exam,69.5,100,2026-09-25
+R06024,English,Unit Test 1,68.1,100,2026-01-20
+R06024,English,Unit Test 2,77.5,100,2026-03-15
+R06024,English,Midterm,78.2,100,2026-06-10
+R06024,English,Final Exam,78.3,100,2026-09-25
+R06024,History,Unit Test 1,58.0,100,2026-01-20
+R06024,History,Unit Test 2,58.8,100,2026-03-15
+R06024,History,Midterm,48.0,100,2026-06-10
+R06024,History,Final Exam,58.1,100,2026-09-25
+R06025,Mathematics,Unit Test 1,47.2,100,2026-01-20
+R06025,Mathematics,Unit Test 2,34.2,100,2026-03-15
+R06025,Mathematics,Midterm,41.0,100,2026-06-10
+R06025,Mathematics,Final Exam,35.6,100,2026-09-25
+R06025,Science,Unit Test 1,51.3,100,2026-01-20
+R06025,Science,Unit Test 2,50.3,100,2026-03-15
+R06025,Science,Midterm,40.1,100,2026-06-10
+R06025,Science,Final Exam,39.4,100,2026-09-25
+R06025,English,Unit Test 1,53.5,100,2026-01-20
+R06025,English,Unit Test 2,41.9,100,2026-03-15
+R06025,English,Midterm,45.1,100,2026-06-10
+R06025,English,Final Exam,48.5,100,2026-09-25
+R06025,History,Unit Test 1,20.9,100,2026-01-20
+R06025,History,Unit Test 2,28.5,100,2026-03-15
+R06025,History,Midterm,29.6,100,2026-06-10
+R06025,History,Final Exam,30.6,100,2026-09-25
+R06026,Mathematics,Unit Test 1,43.0,100,2026-01-20
+R06026,Mathematics,Unit Test 2,38.1,100,2026-03-15
+R06026,Mathematics,Midterm,37.1,100,2026-06-10
+R06026,Mathematics,Final Exam,38.0,100,2026-09-25
+R06026,Science,Unit Test 1,33.6,100,2026-01-20
+R06026,Science,Unit Test 2,33.9,100,2026-03-15
+R06026,Science,Midterm,48.8,100,2026-06-10
+R06026,Science,Final Exam,37.3,100,2026-09-25
+R06026,English,Unit Test 1,49.7,100,2026-01-20
+R06026,English,Unit Test 2,48.1,100,2026-03-15
+R06026,English,Midterm,41.8,100,2026-06-10
+R06026,English,Final Exam,44.9,100,2026-09-25
+R06026,History,Unit Test 1,20.6,100,2026-01-20
+R06026,History,Unit Test 2,14.3,100,2026-03-15
+R06026,History,Midterm,12.0,100,2026-06-10
+R06026,History,Final Exam,13.3,100,2026-09-25
+R06027,Mathematics,Unit Test 1,74.8,100,2026-01-20
+R06027,Mathematics,Unit Test 2,67.5,100,2026-03-15
+R06027,Mathematics,Midterm,80.5,100,2026-06-10
+R06027,Mathematics,Final Exam,76.1,100,2026-09-25
+R06027,Science,Unit Test 1,69.4,100,2026-01-20
+R06027,Science,Unit Test 2,71.1,100,2026-03-15
+R06027,Science,Midterm,79.2,100,2026-06-10
+R06027,Science,Final Exam,69.6,100,2026-09-25
+R06027,English,Unit Test 1,72.0,100,2026-01-20
+R06027,English,Unit Test 2,71.6,100,2026-03-15
+R06027,English,Midterm,84.6,100,2026-06-10
+R06027,English,Final Exam,83.1,100,2026-09-25
+R06027,History,Unit Test 1,50.1,100,2026-01-20
+R06027,History,Unit Test 2,62.2,100,2026-03-15
+R06027,History,Midterm,55.4,100,2026-06-10
+R06027,History,Final Exam,57.5,100,2026-09-25
+R06028,Mathematics,Unit Test 1,70.3,100,2026-01-20
+R06028,Mathematics,Unit Test 2,68.3,100,2026-03-15
+R06028,Mathematics,Midterm,67.6,100,2026-06-10
+R06028,Mathematics,Final Exam,62.4,100,2026-09-25
+R06028,Science,Unit Test 1,64.2,100,2026-01-20
+R06028,Science,Unit Test 2,63.5,100,2026-03-15
+R06028,Science,Midterm,60.8,100,2026-06-10
+R06028,Science,Final Exam,75.4,100,2026-09-25
+R06028,English,Unit Test 1,76.8,100,2026-01-20
+R06028,English,Unit Test 2,74.3,100,2026-03-15
+R06028,English,Midterm,63.7,100,2026-06-10
+R06028,English,Final Exam,74.3,100,2026-09-25
+R06028,History,Unit Test 1,48.4,100,2026-01-20
+R06028,History,Unit Test 2,45.9,100,2026-03-15
+R06028,History,Midterm,40.4,100,2026-06-10
+R06028,History,Final Exam,50.9,100,2026-09-25
+R07001,Mathematics,Unit Test 1,64.8,100,2026-01-20
+R07001,Mathematics,Unit Test 2,59.2,100,2026-03-15
+R07001,Mathematics,Midterm,59.9,100,2026-06-10
+R07001,Mathematics,Final Exam,58.7,100,2026-09-25
+R07001,Science,Unit Test 1,64.1,100,2026-01-20
+R07001,Science,Unit Test 2,73.4,100,2026-03-15
+R07001,Science,Midterm,59.3,100,2026-06-10
+R07001,Science,Final Exam,70.7,100,2026-09-25
+R07001,English,Unit Test 1,75.1,100,2026-01-20
+R07001,English,Unit Test 2,72.8,100,2026-03-15
+R07001,English,Midterm,70.1,100,2026-06-10
+R07001,English,Final Exam,68.1,100,2026-09-25
+R07001,History,Unit Test 1,41.1,100,2026-01-20
+R07001,History,Unit Test 2,48.4,100,2026-03-15
+R07001,History,Midterm,49.1,100,2026-06-10
+R07001,History,Final Exam,37.0,100,2026-09-25
+R07002,Mathematics,Unit Test 1,93.6,100,2026-01-20
+R07002,Mathematics,Unit Test 2,78.8,100,2026-03-15
+R07002,Mathematics,Midterm,74.8,100,2026-06-10
+R07002,Mathematics,Final Exam,60.0,100,2026-09-25
+R07002,Science,Unit Test 1,98.3,100,2026-01-20
+R07002,Science,Unit Test 2,92.7,100,2026-03-15
+R07002,Science,Midterm,84.5,100,2026-06-10
+R07002,Science,Final Exam,72.5,100,2026-09-25
+R07002,English,Unit Test 1,95.9,100,2026-01-20
+R07002,English,Unit Test 2,90.2,100,2026-03-15
+R07002,English,Midterm,81.6,100,2026-06-10
+R07002,English,Final Exam,69.9,100,2026-09-25
+R07002,History,Unit Test 1,79.3,100,2026-01-20
+R07002,History,Unit Test 2,60.1,100,2026-03-15
+R07002,History,Midterm,54.8,100,2026-06-10
+R07002,History,Final Exam,42.8,100,2026-09-25
+R07003,Mathematics,Unit Test 1,88.5,100,2026-01-20
+R07003,Mathematics,Unit Test 2,90.5,100,2026-03-15
+R07003,Mathematics,Midterm,92.8,100,2026-06-10
+R07003,Mathematics,Final Exam,86.8,100,2026-09-25
+R07003,Science,Unit Test 1,96.7,100,2026-01-20
+R07003,Science,Unit Test 2,89.6,100,2026-03-15
+R07003,Science,Midterm,90.6,100,2026-06-10
+R07003,Science,Final Exam,83.9,100,2026-09-25
+R07003,English,Unit Test 1,96.4,100,2026-01-20
+R07003,English,Unit Test 2,98.4,100,2026-03-15
+R07003,English,Midterm,87.0,100,2026-06-10
+R07003,English,Final Exam,86.0,100,2026-09-25
+R07003,History,Unit Test 1,74.4,100,2026-01-20
+R07003,History,Unit Test 2,71.6,100,2026-03-15
+R07003,History,Midterm,67.2,100,2026-06-10
+R07003,History,Final Exam,75.2,100,2026-09-25
+R07004,Mathematics,Unit Test 1,39.2,100,2026-01-20
+R07004,Mathematics,Unit Test 2,31.9,100,2026-03-15
+R07004,Mathematics,Midterm,35.5,100,2026-06-10
+R07004,Mathematics,Final Exam,31.8,100,2026-09-25
+R07004,Science,Unit Test 1,49.1,100,2026-01-20
+R07004,Science,Unit Test 2,48.5,100,2026-03-15
+R07004,Science,Midterm,46.2,100,2026-06-10
+R07004,Science,Final Exam,41.0,100,2026-09-25
+R07004,English,Unit Test 1,46.6,100,2026-01-20
+R07004,English,Unit Test 2,42.2,100,2026-03-15
+R07004,English,Midterm,41.1,100,2026-06-10
+R07004,English,Final Exam,43.1,100,2026-09-25
+R07004,History,Unit Test 1,21.0,100,2026-01-20
+R07004,History,Unit Test 2,15.0,100,2026-03-15
+R07004,History,Midterm,28.0,100,2026-06-10
+R07004,History,Final Exam,22.3,100,2026-09-25
+R07005,Mathematics,Unit Test 1,41.0,100,2026-01-20
+R07005,Mathematics,Unit Test 2,35.9,100,2026-03-15
+R07005,Mathematics,Midterm,53.4,100,2026-06-10
+R07005,Mathematics,Final Exam,62.9,100,2026-09-25
+R07005,Science,Unit Test 1,39.6,100,2026-01-20
+R07005,Science,Unit Test 2,38.4,100,2026-03-15
+R07005,Science,Midterm,57.2,100,2026-06-10
+R07005,Science,Final Exam,64.3,100,2026-09-25
+R07005,English,Unit Test 1,45.8,100,2026-01-20
+R07005,English,Unit Test 2,47.1,100,2026-03-15
+R07005,English,Midterm,58.8,100,2026-06-10
+R07005,English,Final Exam,63.1,100,2026-09-25
+R07005,History,Unit Test 1,15.3,100,2026-01-20
+R07005,History,Unit Test 2,26.9,100,2026-03-15
+R07005,History,Midterm,30.0,100,2026-06-10
+R07005,History,Final Exam,37.6,100,2026-09-25
+R07006,Mathematics,Unit Test 1,34.8,100,2026-01-20
+R07006,Mathematics,Unit Test 2,39.7,100,2026-03-15
+R07006,Mathematics,Midterm,40.6,100,2026-06-10
+R07006,Mathematics,Final Exam,37.5,100,2026-09-25
+R07006,Science,Unit Test 1,37.7,100,2026-01-20
+R07006,Science,Unit Test 2,45.5,100,2026-03-15
+R07006,Science,Midterm,46.6,100,2026-06-10
+R07006,Science,Final Exam,43.3,100,2026-09-25
+R07006,English,Unit Test 1,47.0,100,2026-01-20
+R07006,English,Unit Test 2,51.0,100,2026-03-15
+R07006,English,Midterm,47.0,100,2026-06-10
+R07006,English,Final Exam,45.1,100,2026-09-25
+R07006,History,Unit Test 1,17.0,100,2026-01-20
+R07006,History,Unit Test 2,15.2,100,2026-03-15
+R07006,History,Midterm,26.7,100,2026-06-10
+R07006,History,Final Exam,15.5,100,2026-09-25
+R07007,Mathematics,Unit Test 1,47.9,100,2026-01-20
+R07007,Mathematics,Unit Test 2,48.5,100,2026-03-15
+R07007,Mathematics,Midterm,35.2,100,2026-06-10
+R07007,Mathematics,Final Exam,43.1,100,2026-09-25
+R07007,Science,Unit Test 1,39.7,100,2026-01-20
+R07007,Science,Unit Test 2,39.0,100,2026-03-15
+R07007,Science,Midterm,38.9,100,2026-06-10
+R07007,Science,Final Exam,41.4,100,2026-09-25
+R07007,English,Unit Test 1,43.3,100,2026-01-20
+R07007,English,Unit Test 2,43.0,100,2026-03-15
+R07007,English,Midterm,40.3,100,2026-06-10
+R07007,English,Final Exam,53.2,100,2026-09-25
+R07007,History,Unit Test 1,19.1,100,2026-01-20
+R07007,History,Unit Test 2,28.7,100,2026-03-15
+R07007,History,Midterm,22.0,100,2026-06-10
+R07007,History,Final Exam,14.8,100,2026-09-25
+R07008,Mathematics,Unit Test 1,66.4,100,2026-01-20
+R07008,Mathematics,Unit Test 2,59.8,100,2026-03-15
+R07008,Mathematics,Midterm,56.3,100,2026-06-10
+R07008,Mathematics,Final Exam,68.5,100,2026-09-25
+R07008,Science,Unit Test 1,61.5,100,2026-01-20
+R07008,Science,Unit Test 2,57.1,100,2026-03-15
+R07008,Science,Midterm,60.9,100,2026-06-10
+R07008,Science,Final Exam,68.6,100,2026-09-25
+R07008,English,Unit Test 1,58.9,100,2026-01-20
+R07008,English,Unit Test 2,62.7,100,2026-03-15
+R07008,English,Midterm,72.4,100,2026-06-10
+R07008,English,Final Exam,70.0,100,2026-09-25
+R07008,History,Unit Test 1,44.2,100,2026-01-20
+R07008,History,Unit Test 2,45.1,100,2026-03-15
+R07008,History,Midterm,48.3,100,2026-06-10
+R07008,History,Final Exam,45.5,100,2026-09-25
+R07009,Mathematics,Unit Test 1,39.0,100,2026-01-20
+R07009,Mathematics,Unit Test 2,42.6,100,2026-03-15
+R07009,Mathematics,Midterm,38.9,100,2026-06-10
+R07009,Mathematics,Final Exam,37.9,100,2026-09-25
+R07009,Science,Unit Test 1,36.2,100,2026-01-20
+R07009,Science,Unit Test 2,35.5,100,2026-03-15
+R07009,Science,Midterm,34.6,100,2026-06-10
+R07009,Science,Final Exam,39.5,100,2026-09-25
+R07009,English,Unit Test 1,38.7,100,2026-01-20
+R07009,English,Unit Test 2,45.8,100,2026-03-15
+R07009,English,Midterm,48.9,100,2026-06-10
+R07009,English,Final Exam,38.5,100,2026-09-25
+R07009,History,Unit Test 1,17.0,100,2026-01-20
+R07009,History,Unit Test 2,22.0,100,2026-03-15
+R07009,History,Midterm,13.1,100,2026-06-10
+R07009,History,Final Exam,24.2,100,2026-09-25
+R07010,Mathematics,Unit Test 1,85.7,100,2026-01-20
+R07010,Mathematics,Unit Test 2,78.3,100,2026-03-15
+R07010,Mathematics,Midterm,91.7,100,2026-06-10
+R07010,Mathematics,Final Exam,86.3,100,2026-09-25
+R07010,Science,Unit Test 1,92.5,100,2026-01-20
+R07010,Science,Unit Test 2,95.9,100,2026-03-15
+R07010,Science,Midterm,96.3,100,2026-06-10
+R07010,Science,Final Exam,87.2,100,2026-09-25
+R07010,English,Unit Test 1,84.1,100,2026-01-20
+R07010,English,Unit Test 2,97.3,100,2026-03-15
+R07010,English,Midterm,98.5,100,2026-06-10
+R07010,English,Final Exam,85.7,100,2026-09-25
+R07010,History,Unit Test 1,64.0,100,2026-01-20
+R07010,History,Unit Test 2,63.4,100,2026-03-15
+R07010,History,Midterm,71.4,100,2026-06-10
+R07010,History,Final Exam,75.2,100,2026-09-25
+R07011,Mathematics,Unit Test 1,33.8,100,2026-01-20
+R07011,Mathematics,Unit Test 2,36.2,100,2026-03-15
+R07011,Mathematics,Midterm,44.2,100,2026-06-10
+R07011,Mathematics,Final Exam,37.9,100,2026-09-25
+R07011,Science,Unit Test 1,37.9,100,2026-01-20
+R07011,Science,Unit Test 2,42.2,100,2026-03-15
+R07011,Science,Midterm,34.9,100,2026-06-10
+R07011,Science,Final Exam,47.3,100,2026-09-25
+R07011,English,Unit Test 1,42.5,100,2026-01-20
+R07011,English,Unit Test 2,42.1,100,2026-03-15
+R07011,English,Midterm,48.5,100,2026-06-10
+R07011,English,Final Exam,43.9,100,2026-09-25
+R07011,History,Unit Test 1,28.5,100,2026-01-20
+R07011,History,Unit Test 2,15.6,100,2026-03-15
+R07011,History,Midterm,20.8,100,2026-06-10
+R07011,History,Final Exam,27.5,100,2026-09-25
+R07012,Mathematics,Unit Test 1,57.2,100,2026-01-20
+R07012,Mathematics,Unit Test 2,55.4,100,2026-03-15
+R07012,Mathematics,Midterm,55.8,100,2026-06-10
+R07012,Mathematics,Final Exam,49.6,100,2026-09-25
+R07012,Science,Unit Test 1,55.7,100,2026-01-20
+R07012,Science,Unit Test 2,50.5,100,2026-03-15
+R07012,Science,Midterm,50.8,100,2026-06-10
+R07012,Science,Final Exam,64.2,100,2026-09-25
+R07012,English,Unit Test 1,61.6,100,2026-01-20
+R07012,English,Unit Test 2,62.4,100,2026-03-15
+R07012,English,Midterm,60.8,100,2026-06-10
+R07012,English,Final Exam,53.3,100,2026-09-25
+R07012,History,Unit Test 1,32.4,100,2026-01-20
+R07012,History,Unit Test 2,34.0,100,2026-03-15
+R07012,History,Midterm,42.8,100,2026-06-10
+R07012,History,Final Exam,43.1,100,2026-09-25
+R07013,Mathematics,Unit Test 1,98.4,100,2026-01-20
+R07013,Mathematics,Unit Test 2,97.9,100,2026-03-15
+R07013,Mathematics,Midterm,89.9,100,2026-06-10
+R07013,Mathematics,Final Exam,85.1,100,2026-09-25
+R07013,Science,Unit Test 1,100,100,2026-01-20
+R07013,Science,Unit Test 2,87.6,100,2026-03-15
+R07013,Science,Midterm,99.3,100,2026-06-10
+R07013,Science,Final Exam,89.6,100,2026-09-25
+R07013,English,Unit Test 1,98.8,100,2026-01-20
+R07013,English,Unit Test 2,100,100,2026-03-15
+R07013,English,Midterm,100,100,2026-06-10
+R07013,English,Final Exam,90.8,100,2026-09-25
+R07013,History,Unit Test 1,75.1,100,2026-01-20
+R07013,History,Unit Test 2,77.8,100,2026-03-15
+R07013,History,Midterm,77.2,100,2026-06-10
+R07013,History,Final Exam,71.1,100,2026-09-25
+R07014,Mathematics,Unit Test 1,77.5,100,2026-01-20
+R07014,Mathematics,Unit Test 2,73.7,100,2026-03-15
+R07014,Mathematics,Midterm,71.9,100,2026-06-10
+R07014,Mathematics,Final Exam,74.0,100,2026-09-25
+R07014,Science,Unit Test 1,73.1,100,2026-01-20
+R07014,Science,Unit Test 2,78.1,100,2026-03-15
+R07014,Science,Midterm,69.2,100,2026-06-10
+R07014,Science,Final Exam,76.8,100,2026-09-25
+R07014,English,Unit Test 1,78.5,100,2026-01-20
+R07014,English,Unit Test 2,83.3,100,2026-03-15
+R07014,English,Midterm,78.4,100,2026-06-10
+R07014,English,Final Exam,75.3,100,2026-09-25
+R07014,History,Unit Test 1,56.4,100,2026-01-20
+R07014,History,Unit Test 2,56.3,100,2026-03-15
+R07014,History,Midterm,49.3,100,2026-06-10
+R07014,History,Final Exam,54.0,100,2026-09-25
+R07015,Mathematics,Unit Test 1,43.5,100,2026-01-20
+R07015,Mathematics,Unit Test 2,46.1,100,2026-03-15
+R07015,Mathematics,Midterm,48.3,100,2026-06-10
+R07015,Mathematics,Final Exam,39.7,100,2026-09-25
+R07015,Science,Unit Test 1,56.7,100,2026-01-20
+R07015,Science,Unit Test 2,44.8,100,2026-03-15
+R07015,Science,Midterm,47.2,100,2026-06-10
+R07015,Science,Final Exam,48.5,100,2026-09-25
+R07015,English,Unit Test 1,45.7,100,2026-01-20
+R07015,English,Unit Test 2,53.4,100,2026-03-15
+R07015,English,Midterm,49.6,100,2026-06-10
+R07015,English,Final Exam,59.4,100,2026-09-25
+R07015,History,Unit Test 1,28.9,100,2026-01-20
+R07015,History,Unit Test 2,25.9,100,2026-03-15
+R07015,History,Midterm,29.7,100,2026-06-10
+R07015,History,Final Exam,30.9,100,2026-09-25
+R07016,Mathematics,Unit Test 1,46.2,100,2026-01-20
+R07016,Mathematics,Unit Test 2,44.0,100,2026-03-15
+R07016,Mathematics,Midterm,47.5,100,2026-06-10
+R07016,Mathematics,Final Exam,52.5,100,2026-09-25
+R07016,Science,Unit Test 1,56.1,100,2026-01-20
+R07016,Science,Unit Test 2,60.5,100,2026-03-15
+R07016,Science,Midterm,49.8,100,2026-06-10
+R07016,Science,Final Exam,54.0,100,2026-09-25
+R07016,English,Unit Test 1,61.4,100,2026-01-20
+R07016,English,Unit Test 2,52.1,100,2026-03-15
+R07016,English,Midterm,55.2,100,2026-06-10
+R07016,English,Final Exam,57.4,100,2026-09-25
+R07016,History,Unit Test 1,34.6,100,2026-01-20
+R07016,History,Unit Test 2,35.8,100,2026-03-15
+R07016,History,Midterm,40.4,100,2026-06-10
+R07016,History,Final Exam,26.2,100,2026-09-25
+R07017,Mathematics,Unit Test 1,70.4,100,2026-01-20
+R07017,Mathematics,Unit Test 2,64.7,100,2026-03-15
+R07017,Mathematics,Midterm,66.2,100,2026-06-10
+R07017,Mathematics,Final Exam,60.7,100,2026-09-25
+R07017,Science,Unit Test 1,67.9,100,2026-01-20
+R07017,Science,Unit Test 2,63.4,100,2026-03-15
+R07017,Science,Midterm,61.2,100,2026-06-10
+R07017,Science,Final Exam,73.4,100,2026-09-25
+R07017,English,Unit Test 1,72.7,100,2026-01-20
+R07017,English,Unit Test 2,63.8,100,2026-03-15
+R07017,English,Midterm,63.9,100,2026-06-10
+R07017,English,Final Exam,68.7,100,2026-09-25
+R07017,History,Unit Test 1,51.2,100,2026-01-20
+R07017,History,Unit Test 2,45.5,100,2026-03-15
+R07017,History,Midterm,46.9,100,2026-06-10
+R07017,History,Final Exam,45.7,100,2026-09-25
+R07018,Mathematics,Unit Test 1,87.5,100,2026-01-20
+R07018,Mathematics,Unit Test 2,84.2,100,2026-03-15
+R07018,Mathematics,Midterm,77.0,100,2026-06-10
+R07018,Mathematics,Final Exam,75.7,100,2026-09-25
+R07018,Science,Unit Test 1,86.6,100,2026-01-20
+R07018,Science,Unit Test 2,88.8,100,2026-03-15
+R07018,Science,Midterm,79.6,100,2026-06-10
+R07018,Science,Final Exam,82.2,100,2026-09-25
+R07018,English,Unit Test 1,90.2,100,2026-01-20
+R07018,English,Unit Test 2,87.0,100,2026-03-15
+R07018,English,Midterm,83.8,100,2026-06-10
+R07018,English,Final Exam,86.5,100,2026-09-25
+R07018,History,Unit Test 1,61.8,100,2026-01-20
+R07018,History,Unit Test 2,71.0,100,2026-03-15
+R07018,History,Midterm,65.8,100,2026-06-10
+R07018,History,Final Exam,57.9,100,2026-09-25
+R07019,Mathematics,Unit Test 1,61.7,100,2026-01-20
+R07019,Mathematics,Unit Test 2,66.3,100,2026-03-15
+R07019,Mathematics,Midterm,56.3,100,2026-06-10
+R07019,Mathematics,Final Exam,56.7,100,2026-09-25
+R07019,Science,Unit Test 1,71.7,100,2026-01-20
+R07019,Science,Unit Test 2,75.9,100,2026-03-15
+R07019,Science,Midterm,72.9,100,2026-06-10
+R07019,Science,Final Exam,61.4,100,2026-09-25
+R07019,English,Unit Test 1,69.7,100,2026-01-20
+R07019,English,Unit Test 2,74.1,100,2026-03-15
+R07019,English,Midterm,64.3,100,2026-06-10
+R07019,English,Final Exam,65.4,100,2026-09-25
+R07019,History,Unit Test 1,44.6,100,2026-01-20
+R07019,History,Unit Test 2,40.0,100,2026-03-15
+R07019,History,Midterm,39.5,100,2026-06-10
+R07019,History,Final Exam,48.5,100,2026-09-25
+R07020,Mathematics,Unit Test 1,46.6,100,2026-01-20
+R07020,Mathematics,Unit Test 2,53.6,100,2026-03-15
+R07020,Mathematics,Midterm,50.0,100,2026-06-10
+R07020,Mathematics,Final Exam,55.7,100,2026-09-25
+R07020,Science,Unit Test 1,49.7,100,2026-01-20
+R07020,Science,Unit Test 2,50.6,100,2026-03-15
+R07020,Science,Midterm,49.1,100,2026-06-10
+R07020,Science,Final Exam,46.0,100,2026-09-25
+R07020,English,Unit Test 1,51.7,100,2026-01-20
+R07020,English,Unit Test 2,52.8,100,2026-03-15
+R07020,English,Midterm,55.0,100,2026-06-10
+R07020,English,Final Exam,52.5,100,2026-09-25
+R07020,History,Unit Test 1,38.9,100,2026-01-20
+R07020,History,Unit Test 2,37.1,100,2026-03-15
+R07020,History,Midterm,28.6,100,2026-06-10
+R07020,History,Final Exam,26.4,100,2026-09-25
+R08001,Mathematics,Unit Test 1,65.7,100,2026-01-20
+R08001,Mathematics,Unit Test 2,59.7,100,2026-03-15
+R08001,Mathematics,Midterm,60.9,100,2026-06-10
+R08001,Mathematics,Final Exam,69.2,100,2026-09-25
+R08001,Science,Unit Test 1,63.9,100,2026-01-20
+R08001,Science,Unit Test 2,77.4,100,2026-03-15
+R08001,Science,Midterm,63.2,100,2026-06-10
+R08001,Science,Final Exam,77.8,100,2026-09-25
+R08001,English,Unit Test 1,70.2,100,2026-01-20
+R08001,English,Unit Test 2,72.7,100,2026-03-15
+R08001,English,Midterm,70.3,100,2026-06-10
+R08001,English,Final Exam,73.0,100,2026-09-25
+R08001,History,Unit Test 1,46.2,100,2026-01-20
+R08001,History,Unit Test 2,41.6,100,2026-03-15
+R08001,History,Midterm,40.6,100,2026-06-10
+R08001,History,Final Exam,53.0,100,2026-09-25
+R08002,Mathematics,Unit Test 1,85.5,100,2026-01-20
+R08002,Mathematics,Unit Test 2,90.2,100,2026-03-15
+R08002,Mathematics,Midterm,78.9,100,2026-06-10
+R08002,Mathematics,Final Exam,85.9,100,2026-09-25
+R08002,Science,Unit Test 1,90.6,100,2026-01-20
+R08002,Science,Unit Test 2,87.9,100,2026-03-15
+R08002,Science,Midterm,84.3,100,2026-06-10
+R08002,Science,Final Exam,92.7,100,2026-09-25
+R08002,English,Unit Test 1,95.0,100,2026-01-20
+R08002,English,Unit Test 2,98.0,100,2026-03-15
+R08002,English,Midterm,85.3,100,2026-06-10
+R08002,English,Final Exam,84.6,100,2026-09-25
+R08002,History,Unit Test 1,70.1,100,2026-01-20
+R08002,History,Unit Test 2,69.9,100,2026-03-15
+R08002,History,Midterm,62.7,100,2026-06-10
+R08002,History,Final Exam,70.5,100,2026-09-25
+R08003,Mathematics,Unit Test 1,94.8,100,2026-01-20
+R08003,Mathematics,Unit Test 2,87.6,100,2026-03-15
+R08003,Mathematics,Midterm,82.5,100,2026-06-10
+R08003,Mathematics,Final Exam,95.8,100,2026-09-25
+R08003,Science,Unit Test 1,85.1,100,2026-01-20
+R08003,Science,Unit Test 2,98.8,100,2026-03-15
+R08003,Science,Midterm,87.1,100,2026-06-10
+R08003,Science,Final Exam,89.8,100,2026-09-25
+R08003,English,Unit Test 1,98.2,100,2026-01-20
+R08003,English,Unit Test 2,100,100,2026-03-15
+R08003,English,Midterm,89.8,100,2026-06-10
+R08003,English,Final Exam,87.4,100,2026-09-25
+R08003,History,Unit Test 1,63.2,100,2026-01-20
+R08003,History,Unit Test 2,71.9,100,2026-03-15
+R08003,History,Midterm,72.1,100,2026-06-10
+R08003,History,Final Exam,77.5,100,2026-09-25
+R08004,Mathematics,Unit Test 1,88.6,100,2026-01-20
+R08004,Mathematics,Unit Test 2,89.0,100,2026-03-15
+R08004,Mathematics,Midterm,93.8,100,2026-06-10
+R08004,Mathematics,Final Exam,93.0,100,2026-09-25
+R08004,Science,Unit Test 1,91.3,100,2026-01-20
+R08004,Science,Unit Test 2,95.7,100,2026-03-15
+R08004,Science,Midterm,91.1,100,2026-06-10
+R08004,Science,Final Exam,85.7,100,2026-09-25
+R08004,English,Unit Test 1,97.5,100,2026-01-20
+R08004,English,Unit Test 2,96.1,100,2026-03-15
+R08004,English,Midterm,100,100,2026-06-10
+R08004,English,Final Exam,97.1,100,2026-09-25
+R08004,History,Unit Test 1,65.1,100,2026-01-20
+R08004,History,Unit Test 2,74.9,100,2026-03-15
+R08004,History,Midterm,71.4,100,2026-06-10
+R08004,History,Final Exam,63.9,100,2026-09-25
+R08005,Mathematics,Unit Test 1,86.4,100,2026-01-20
+R08005,Mathematics,Unit Test 2,93.2,100,2026-03-15
+R08005,Mathematics,Midterm,88.9,100,2026-06-10
+R08005,Mathematics,Final Exam,85.7,100,2026-09-25
+R08005,Science,Unit Test 1,83.0,100,2026-01-20
+R08005,Science,Unit Test 2,93.6,100,2026-03-15
+R08005,Science,Midterm,98.7,100,2026-06-10
+R08005,Science,Final Exam,96.6,100,2026-09-25
+R08005,English,Unit Test 1,88.4,100,2026-01-20
+R08005,English,Unit Test 2,86.8,100,2026-03-15
+R08005,English,Midterm,92.4,100,2026-06-10
+R08005,English,Final Exam,89.3,100,2026-09-25
+R08005,History,Unit Test 1,70.0,100,2026-01-20
+R08005,History,Unit Test 2,68.1,100,2026-03-15
+R08005,History,Midterm,72.8,100,2026-06-10
+R08005,History,Final Exam,75.7,100,2026-09-25
+R08006,Mathematics,Unit Test 1,45.4,100,2026-01-20
+R08006,Mathematics,Unit Test 2,51.5,100,2026-03-15
+R08006,Mathematics,Midterm,50.7,100,2026-06-10
+R08006,Mathematics,Final Exam,41.9,100,2026-09-25
+R08006,Science,Unit Test 1,55.7,100,2026-01-20
+R08006,Science,Unit Test 2,48.2,100,2026-03-15
+R08006,Science,Midterm,52.5,100,2026-06-10
+R08006,Science,Final Exam,51.5,100,2026-09-25
+R08006,English,Unit Test 1,56.3,100,2026-01-20
+R08006,English,Unit Test 2,59.8,100,2026-03-15
+R08006,English,Midterm,60.2,100,2026-06-10
+R08006,English,Final Exam,46.4,100,2026-09-25
+R08006,History,Unit Test 1,22.1,100,2026-01-20
+R08006,History,Unit Test 2,22.5,100,2026-03-15
+R08006,History,Midterm,35.7,100,2026-06-10
+R08006,History,Final Exam,32.5,100,2026-09-25
+R08007,Mathematics,Unit Test 1,63.4,100,2026-01-20
+R08007,Mathematics,Unit Test 2,59.7,100,2026-03-15
+R08007,Mathematics,Midterm,58.5,100,2026-06-10
+R08007,Mathematics,Final Exam,63.1,100,2026-09-25
+R08007,Science,Unit Test 1,72.8,100,2026-01-20
+R08007,Science,Unit Test 2,70.9,100,2026-03-15
+R08007,Science,Midterm,67.3,100,2026-06-10
+R08007,Science,Final Exam,62.6,100,2026-09-25
+R08007,English,Unit Test 1,74.7,100,2026-01-20
+R08007,English,Unit Test 2,71.2,100,2026-03-15
+R08007,English,Midterm,67.0,100,2026-06-10
+R08007,English,Final Exam,62.2,100,2026-09-25
+R08007,History,Unit Test 1,51.0,100,2026-01-20
+R08007,History,Unit Test 2,37.4,100,2026-03-15
+R08007,History,Midterm,50.8,100,2026-06-10
+R08007,History,Final Exam,38.1,100,2026-09-25
+R08008,Mathematics,Unit Test 1,78.6,100,2026-01-20
+R08008,Mathematics,Unit Test 2,65.4,100,2026-03-15
+R08008,Mathematics,Midterm,60.2,100,2026-06-10
+R08008,Mathematics,Final Exam,47.0,100,2026-09-25
+R08008,Science,Unit Test 1,74.1,100,2026-01-20
+R08008,Science,Unit Test 2,73.8,100,2026-03-15
+R08008,Science,Midterm,57.1,100,2026-06-10
+R08008,Science,Final Exam,48.2,100,2026-09-25
+R08008,English,Unit Test 1,81.7,100,2026-01-20
+R08008,English,Unit Test 2,74.2,100,2026-03-15
+R08008,English,Midterm,66.6,100,2026-06-10
+R08008,English,Final Exam,55.3,100,2026-09-25
+R08008,History,Unit Test 1,61.7,100,2026-01-20
+R08008,History,Unit Test 2,51.4,100,2026-03-15
+R08008,History,Midterm,30.0,100,2026-06-10
+R08008,History,Final Exam,24.2,100,2026-09-25
+R08009,Mathematics,Unit Test 1,63.7,100,2026-01-20
+R08009,Mathematics,Unit Test 2,59.7,100,2026-03-15
+R08009,Mathematics,Midterm,66.0,100,2026-06-10
+R08009,Mathematics,Final Exam,54.3,100,2026-09-25
+R08009,Science,Unit Test 1,60.6,100,2026-01-20
+R08009,Science,Unit Test 2,60.4,100,2026-03-15
+R08009,Science,Midterm,66.7,100,2026-06-10
+R08009,Science,Final Exam,58.1,100,2026-09-25
+R08009,English,Unit Test 1,63.6,100,2026-01-20
+R08009,English,Unit Test 2,67.4,100,2026-03-15
+R08009,English,Midterm,61.5,100,2026-06-10
+R08009,English,Final Exam,60.7,100,2026-09-25
+R08009,History,Unit Test 1,34.9,100,2026-01-20
+R08009,History,Unit Test 2,47.1,100,2026-03-15
+R08009,History,Midterm,44.6,100,2026-06-10
+R08009,History,Final Exam,44.9,100,2026-09-25
+R08010,Mathematics,Unit Test 1,50.6,100,2026-01-20
+R08010,Mathematics,Unit Test 2,48.3,100,2026-03-15
+R08010,Mathematics,Midterm,60.3,100,2026-06-10
+R08010,Mathematics,Final Exam,61.9,100,2026-09-25
+R08010,Science,Unit Test 1,52.4,100,2026-01-20
+R08010,Science,Unit Test 2,65.6,100,2026-03-15
+R08010,Science,Midterm,62.8,100,2026-06-10
+R08010,Science,Final Exam,58.8,100,2026-09-25
+R08010,English,Unit Test 1,64.4,100,2026-01-20
+R08010,English,Unit Test 2,60.0,100,2026-03-15
+R08010,English,Midterm,60.6,100,2026-06-10
+R08010,English,Final Exam,60.7,100,2026-09-25
+R08010,History,Unit Test 1,35.8,100,2026-01-20
+R08010,History,Unit Test 2,34.1,100,2026-03-15
+R08010,History,Midterm,40.6,100,2026-06-10
+R08010,History,Final Exam,39.6,100,2026-09-25
+R08011,Mathematics,Unit Test 1,82.0,100,2026-01-20
+R08011,Mathematics,Unit Test 2,71.2,100,2026-03-15
+R08011,Mathematics,Midterm,67.2,100,2026-06-10
+R08011,Mathematics,Final Exam,72.6,100,2026-09-25
+R08011,Science,Unit Test 1,81.6,100,2026-01-20
+R08011,Science,Unit Test 2,85.1,100,2026-03-15
+R08011,Science,Midterm,79.6,100,2026-06-10
+R08011,Science,Final Exam,70.4,100,2026-09-25
+R08011,English,Unit Test 1,78.4,100,2026-01-20
+R08011,English,Unit Test 2,80.9,100,2026-03-15
+R08011,English,Midterm,80.8,100,2026-06-10
+R08011,English,Final Exam,77.9,100,2026-09-25
+R08011,History,Unit Test 1,49.3,100,2026-01-20
+R08011,History,Unit Test 2,54.6,100,2026-03-15
+R08011,History,Midterm,56.6,100,2026-06-10
+R08011,History,Final Exam,52.4,100,2026-09-25
+R08012,Mathematics,Unit Test 1,65.7,100,2026-01-20
+R08012,Mathematics,Unit Test 2,57.6,100,2026-03-15
+R08012,Mathematics,Midterm,60.5,100,2026-06-10
+R08012,Mathematics,Final Exam,55.6,100,2026-09-25
+R08012,Science,Unit Test 1,59.8,100,2026-01-20
+R08012,Science,Unit Test 2,57.9,100,2026-03-15
+R08012,Science,Midterm,69.3,100,2026-06-10
+R08012,Science,Final Exam,61.1,100,2026-09-25
+R08012,English,Unit Test 1,67.7,100,2026-01-20
+R08012,English,Unit Test 2,64.2,100,2026-03-15
+R08012,English,Midterm,70.9,100,2026-06-10
+R08012,English,Final Exam,72.1,100,2026-09-25
+R08012,History,Unit Test 1,38.4,100,2026-01-20
+R08012,History,Unit Test 2,49.2,100,2026-03-15
+R08012,History,Midterm,42.3,100,2026-06-10
+R08012,History,Final Exam,48.3,100,2026-09-25
+R08013,Mathematics,Unit Test 1,46.1,100,2026-01-20
+R08013,Mathematics,Unit Test 2,47.5,100,2026-03-15
+R08013,Mathematics,Midterm,41.4,100,2026-06-10
+R08013,Mathematics,Final Exam,45.2,100,2026-09-25
+R08013,Science,Unit Test 1,44.6,100,2026-01-20
+R08013,Science,Unit Test 2,48.6,100,2026-03-15
+R08013,Science,Midterm,53.8,100,2026-06-10
+R08013,Science,Final Exam,45.6,100,2026-09-25
+R08013,English,Unit Test 1,49.4,100,2026-01-20
+R08013,English,Unit Test 2,60.1,100,2026-03-15
+R08013,English,Midterm,55.2,100,2026-06-10
+R08013,English,Final Exam,55.5,100,2026-09-25
+R08013,History,Unit Test 1,25.5,100,2026-01-20
+R08013,History,Unit Test 2,36.9,100,2026-03-15
+R08013,History,Midterm,26.6,100,2026-06-10
+R08013,History,Final Exam,23.7,100,2026-09-25
+R08014,Mathematics,Unit Test 1,52.4,100,2026-01-20
+R08014,Mathematics,Unit Test 2,54.7,100,2026-03-15
+R08014,Mathematics,Midterm,55.0,100,2026-06-10
+R08014,Mathematics,Final Exam,47.4,100,2026-09-25
+R08014,Science,Unit Test 1,62.8,100,2026-01-20
+R08014,Science,Unit Test 2,54.7,100,2026-03-15
+R08014,Science,Midterm,65.2,100,2026-06-10
+R08014,Science,Final Exam,55.3,100,2026-09-25
+R08014,English,Unit Test 1,51.7,100,2026-01-20
+R08014,English,Unit Test 2,51.8,100,2026-03-15
+R08014,English,Midterm,57.2,100,2026-06-10
+R08014,English,Final Exam,62.5,100,2026-09-25
+R08014,History,Unit Test 1,35.0,100,2026-01-20
+R08014,History,Unit Test 2,40.8,100,2026-03-15
+R08014,History,Midterm,41.6,100,2026-06-10
+R08014,History,Final Exam,41.1,100,2026-09-25
+R08015,Mathematics,Unit Test 1,45.2,100,2026-01-20
+R08015,Mathematics,Unit Test 2,49.7,100,2026-03-15
+R08015,Mathematics,Midterm,46.3,100,2026-06-10
+R08015,Mathematics,Final Exam,36.4,100,2026-09-25
+R08015,Science,Unit Test 1,44.1,100,2026-01-20
+R08015,Science,Unit Test 2,42.7,100,2026-03-15
+R08015,Science,Midterm,40.4,100,2026-06-10
+R08015,Science,Final Exam,53.7,100,2026-09-25
+R08015,English,Unit Test 1,49.1,100,2026-01-20
+R08015,English,Unit Test 2,43.9,100,2026-03-15
+R08015,English,Midterm,54.6,100,2026-06-10
+R08015,English,Final Exam,46.9,100,2026-09-25
+R08015,History,Unit Test 1,20.7,100,2026-01-20
+R08015,History,Unit Test 2,28.5,100,2026-03-15
+R08015,History,Midterm,19.7,100,2026-06-10
+R08015,History,Final Exam,32.0,100,2026-09-25
+R08016,Mathematics,Unit Test 1,87.3,100,2026-01-20
+R08016,Mathematics,Unit Test 2,73.2,100,2026-03-15
+R08016,Mathematics,Midterm,81.1,100,2026-06-10
+R08016,Mathematics,Final Exam,72.7,100,2026-09-25
+R08016,Science,Unit Test 1,91.0,100,2026-01-20
+R08016,Science,Unit Test 2,80.4,100,2026-03-15
+R08016,Science,Midterm,84.5,100,2026-06-10
+R08016,Science,Final Exam,88.1,100,2026-09-25
+R08016,English,Unit Test 1,90.5,100,2026-01-20
+R08016,English,Unit Test 2,86.0,100,2026-03-15
+R08016,English,Midterm,79.9,100,2026-06-10
+R08016,English,Final Exam,83.4,100,2026-09-25
+R08016,History,Unit Test 1,54.4,100,2026-01-20
+R08016,History,Unit Test 2,57.5,100,2026-03-15
+R08016,History,Midterm,66.3,100,2026-06-10
+R08016,History,Final Exam,63.7,100,2026-09-25
+R08017,Mathematics,Unit Test 1,76.6,100,2026-01-20
+R08017,Mathematics,Unit Test 2,88.0,100,2026-03-15
+R08017,Mathematics,Midterm,95.1,100,2026-06-10
+R08017,Mathematics,Final Exam,100,100,2026-09-25
+R08017,Science,Unit Test 1,79.8,100,2026-01-20
+R08017,Science,Unit Test 2,87.6,100,2026-03-15
+R08017,Science,Midterm,97.6,100,2026-06-10
+R08017,Science,Final Exam,100,100,2026-09-25
+R08017,English,Unit Test 1,88.5,100,2026-01-20
+R08017,English,Unit Test 2,98.2,100,2026-03-15
+R08017,English,Midterm,100,100,2026-06-10
+R08017,English,Final Exam,100,100,2026-09-25
+R08017,History,Unit Test 1,66.2,100,2026-01-20
+R08017,History,Unit Test 2,72.3,100,2026-03-15
+R08017,History,Midterm,72.1,100,2026-06-10
+R08017,History,Final Exam,90.9,100,2026-09-25
+R08018,Mathematics,Unit Test 1,65.9,100,2026-01-20
+R08018,Mathematics,Unit Test 2,74.6,100,2026-03-15
+R08018,Mathematics,Midterm,70.6,100,2026-06-10
+R08018,Mathematics,Final Exam,76.7,100,2026-09-25
+R08018,Science,Unit Test 1,81.1,100,2026-01-20
+R08018,Science,Unit Test 2,84.0,100,2026-03-15
+R08018,Science,Midterm,83.5,100,2026-06-10
+R08018,Science,Final Exam,74.8,100,2026-09-25
+R08018,English,Unit Test 1,71.0,100,2026-01-20
+R08018,English,Unit Test 2,71.9,100,2026-03-15
+R08018,English,Midterm,86.2,100,2026-06-10
+R08018,English,Final Exam,75.8,100,2026-09-25
+R08018,History,Unit Test 1,50.4,100,2026-01-20
+R08018,History,Unit Test 2,48.5,100,2026-03-15
+R08018,History,Midterm,52.5,100,2026-06-10
+R08018,History,Final Exam,52.0,100,2026-09-25
+R08019,Mathematics,Unit Test 1,60.6,100,2026-01-20
+R08019,Mathematics,Unit Test 2,51.8,100,2026-03-15
+R08019,Mathematics,Midterm,56.1,100,2026-06-10
+R08019,Mathematics,Final Exam,63.1,100,2026-09-25
+R08019,Science,Unit Test 1,59.9,100,2026-01-20
+R08019,Science,Unit Test 2,55.3,100,2026-03-15
+R08019,Science,Midterm,59.6,100,2026-06-10
+R08019,Science,Final Exam,56.8,100,2026-09-25
+R08019,English,Unit Test 1,55.3,100,2026-01-20
+R08019,English,Unit Test 2,64.0,100,2026-03-15
+R08019,English,Midterm,59.6,100,2026-06-10
+R08019,English,Final Exam,67.7,100,2026-09-25
+R08019,History,Unit Test 1,35.0,100,2026-01-20
+R08019,History,Unit Test 2,32.6,100,2026-03-15
+R08019,History,Midterm,38.2,100,2026-06-10
+R08019,History,Final Exam,38.6,100,2026-09-25
+R08020,Mathematics,Unit Test 1,44.9,100,2026-01-20
+R08020,Mathematics,Unit Test 2,50.6,100,2026-03-15
+R08020,Mathematics,Midterm,52.5,100,2026-06-10
+R08020,Mathematics,Final Exam,55.0,100,2026-09-25
+R08020,Science,Unit Test 1,61.2,100,2026-01-20
+R08020,Science,Unit Test 2,55.4,100,2026-03-15
+R08020,Science,Midterm,59.8,100,2026-06-10
+R08020,Science,Final Exam,48.3,100,2026-09-25
+R08020,English,Unit Test 1,60.5,100,2026-01-20
+R08020,English,Unit Test 2,64.0,100,2026-03-15
+R08020,English,Midterm,55.3,100,2026-06-10
+R08020,English,Final Exam,52.6,100,2026-09-25
+R08020,History,Unit Test 1,28.2,100,2026-01-20
+R08020,History,Unit Test 2,28.2,100,2026-03-15
+R08020,History,Midterm,30.7,100,2026-06-10
+R08020,History,Final Exam,31.1,100,2026-09-25
+R08021,Mathematics,Unit Test 1,38.4,100,2026-01-20
+R08021,Mathematics,Unit Test 2,49.1,100,2026-03-15
+R08021,Mathematics,Midterm,51.5,100,2026-06-10
+R08021,Mathematics,Final Exam,38.1,100,2026-09-25
+R08021,Science,Unit Test 1,50.1,100,2026-01-20
+R08021,Science,Unit Test 2,46.9,100,2026-03-15
+R08021,Science,Midterm,47.9,100,2026-06-10
+R08021,Science,Final Exam,48.0,100,2026-09-25
+R08021,English,Unit Test 1,48.9,100,2026-01-20
+R08021,English,Unit Test 2,54.5,100,2026-03-15
+R08021,English,Midterm,56.9,100,2026-06-10
+R08021,English,Final Exam,46.4,100,2026-09-25
+R08021,History,Unit Test 1,23.6,100,2026-01-20
+R08021,History,Unit Test 2,18.5,100,2026-03-15
+R08021,History,Midterm,24.4,100,2026-06-10
+R08021,History,Final Exam,22.3,100,2026-09-25
+R09001,Mathematics,Unit Test 1,58.6,100,2026-01-20
+R09001,Mathematics,Unit Test 2,69.2,100,2026-03-15
+R09001,Mathematics,Midterm,64.0,100,2026-06-10
+R09001,Mathematics,Final Exam,59.3,100,2026-09-25
+R09001,Science,Unit Test 1,62.5,100,2026-01-20
+R09001,Science,Unit Test 2,69.3,100,2026-03-15
+R09001,Science,Midterm,72.9,100,2026-06-10
+R09001,Science,Final Exam,73.9,100,2026-09-25
+R09001,English,Unit Test 1,73.4,100,2026-01-20
+R09001,English,Unit Test 2,73.8,100,2026-03-15
+R09001,English,Midterm,64.5,100,2026-06-10
+R09001,English,Final Exam,63.9,100,2026-09-25
+R09001,History,Unit Test 1,48.4,100,2026-01-20
+R09001,History,Unit Test 2,47.7,100,2026-03-15
+R09001,History,Midterm,40.7,100,2026-06-10
+R09001,History,Final Exam,42.6,100,2026-09-25
+R09002,Mathematics,Unit Test 1,71.7,100,2026-01-20
+R09002,Mathematics,Unit Test 2,82.6,100,2026-03-15
+R09002,Mathematics,Midterm,79.9,100,2026-06-10
+R09002,Mathematics,Final Exam,85.0,100,2026-09-25
+R09002,Science,Unit Test 1,90.2,100,2026-01-20
+R09002,Science,Unit Test 2,83.9,100,2026-03-15
+R09002,Science,Midterm,81.1,100,2026-06-10
+R09002,Science,Final Exam,80.1,100,2026-09-25
+R09002,English,Unit Test 1,87.8,100,2026-01-20
+R09002,English,Unit Test 2,92.7,100,2026-03-15
+R09002,English,Midterm,79.0,100,2026-06-10
+R09002,English,Final Exam,84.1,100,2026-09-25
+R09002,History,Unit Test 1,65.8,100,2026-01-20
+R09002,History,Unit Test 2,55.7,100,2026-03-15
+R09002,History,Midterm,64.2,100,2026-06-10
+R09002,History,Final Exam,57.5,100,2026-09-25
+R09003,Mathematics,Unit Test 1,43.4,100,2026-01-20
+R09003,Mathematics,Unit Test 2,50.1,100,2026-03-15
+R09003,Mathematics,Midterm,35.0,100,2026-06-10
+R09003,Mathematics,Final Exam,45.6,100,2026-09-25
+R09003,Science,Unit Test 1,47.6,100,2026-01-20
+R09003,Science,Unit Test 2,52.1,100,2026-03-15
+R09003,Science,Midterm,44.1,100,2026-06-10
+R09003,Science,Final Exam,53.3,100,2026-09-25
+R09003,English,Unit Test 1,55.9,100,2026-01-20
+R09003,English,Unit Test 2,41.5,100,2026-03-15
+R09003,English,Midterm,46.1,100,2026-06-10
+R09003,English,Final Exam,44.3,100,2026-09-25
+R09003,History,Unit Test 1,29.6,100,2026-01-20
+R09003,History,Unit Test 2,31.0,100,2026-03-15
+R09003,History,Midterm,28.8,100,2026-06-10
+R09003,History,Final Exam,30.3,100,2026-09-25
+R09004,Mathematics,Unit Test 1,76.7,100,2026-01-20
+R09004,Mathematics,Unit Test 2,89.8,100,2026-03-15
+R09004,Mathematics,Midterm,90.1,100,2026-06-10
+R09004,Mathematics,Final Exam,95.2,100,2026-09-25
+R09004,Science,Unit Test 1,83.1,100,2026-01-20
+R09004,Science,Unit Test 2,86.6,100,2026-03-15
+R09004,Science,Midterm,89.9,100,2026-06-10
+R09004,Science,Final Exam,100,100,2026-09-25
+R09004,English,Unit Test 1,75.6,100,2026-01-20
+R09004,English,Unit Test 2,85.3,100,2026-03-15
+R09004,English,Midterm,92.9,100,2026-06-10
+R09004,English,Final Exam,100,100,2026-09-25
+R09004,History,Unit Test 1,52.1,100,2026-01-20
+R09004,History,Unit Test 2,62.4,100,2026-03-15
+R09004,History,Midterm,76.3,100,2026-06-10
+R09004,History,Final Exam,90.7,100,2026-09-25
+R09005,Mathematics,Unit Test 1,38.6,100,2026-01-20
+R09005,Mathematics,Unit Test 2,53.1,100,2026-03-15
+R09005,Mathematics,Midterm,50.1,100,2026-06-10
+R09005,Mathematics,Final Exam,42.5,100,2026-09-25
+R09005,Science,Unit Test 1,55.7,100,2026-01-20
+R09005,Science,Unit Test 2,52.5,100,2026-03-15
+R09005,Science,Midterm,49.7,100,2026-06-10
+R09005,Science,Final Exam,46.1,100,2026-09-25
+R09005,English,Unit Test 1,51.4,100,2026-01-20
+R09005,English,Unit Test 2,49.9,100,2026-03-15
+R09005,English,Midterm,45.8,100,2026-06-10
+R09005,English,Final Exam,47.1,100,2026-09-25
+R09005,History,Unit Test 1,24.6,100,2026-01-20
+R09005,History,Unit Test 2,27.7,100,2026-03-15
+R09005,History,Midterm,29.7,100,2026-06-10
+R09005,History,Final Exam,32.5,100,2026-09-25
+R09006,Mathematics,Unit Test 1,82.8,100,2026-01-20
+R09006,Mathematics,Unit Test 2,75.0,100,2026-03-15
+R09006,Mathematics,Midterm,77.2,100,2026-06-10
+R09006,Mathematics,Final Exam,63.7,100,2026-09-25
+R09006,Science,Unit Test 1,88.7,100,2026-01-20
+R09006,Science,Unit Test 2,80.7,100,2026-03-15
+R09006,Science,Midterm,77.8,100,2026-06-10
+R09006,Science,Final Exam,66.5,100,2026-09-25
+R09006,English,Unit Test 1,93.4,100,2026-01-20
+R09006,English,Unit Test 2,94.2,100,2026-03-15
+R09006,English,Midterm,69.4,100,2026-06-10
+R09006,English,Final Exam,71.2,100,2026-09-25
+R09006,History,Unit Test 1,74.2,100,2026-01-20
+R09006,History,Unit Test 2,64.6,100,2026-03-15
+R09006,History,Midterm,54.7,100,2026-06-10
+R09006,History,Final Exam,37.6,100,2026-09-25
+R09007,Mathematics,Unit Test 1,57.3,100,2026-01-20
+R09007,Mathematics,Unit Test 2,42.6,100,2026-03-15
+R09007,Mathematics,Midterm,47.6,100,2026-06-10
+R09007,Mathematics,Final Exam,48.2,100,2026-09-25
+R09007,Science,Unit Test 1,59.2,100,2026-01-20
+R09007,Science,Unit Test 2,57.2,100,2026-03-15
+R09007,Science,Midterm,59.2,100,2026-06-10
+R09007,Science,Final Exam,54.8,100,2026-09-25
+R09007,English,Unit Test 1,63.5,100,2026-01-20
+R09007,English,Unit Test 2,52.9,100,2026-03-15
+R09007,English,Midterm,54.2,100,2026-06-10
+R09007,English,Final Exam,56.7,100,2026-09-25
+R09007,History,Unit Test 1,28.9,100,2026-01-20
+R09007,History,Unit Test 2,26.1,100,2026-03-15
+R09007,History,Midterm,34.6,100,2026-06-10
+R09007,History,Final Exam,29.4,100,2026-09-25
+R09008,Mathematics,Unit Test 1,83.2,100,2026-01-20
+R09008,Mathematics,Unit Test 2,79.9,100,2026-03-15
+R09008,Mathematics,Midterm,69.4,100,2026-06-10
+R09008,Mathematics,Final Exam,71.0,100,2026-09-25
+R09008,Science,Unit Test 1,76.3,100,2026-01-20
+R09008,Science,Unit Test 2,78.5,100,2026-03-15
+R09008,Science,Midterm,76.5,100,2026-06-10
+R09008,Science,Final Exam,84.0,100,2026-09-25
+R09008,English,Unit Test 1,78.9,100,2026-01-20
+R09008,English,Unit Test 2,82.0,100,2026-03-15
+R09008,English,Midterm,81.6,100,2026-06-10
+R09008,English,Final Exam,91.2,100,2026-09-25
+R09008,History,Unit Test 1,58.5,100,2026-01-20
+R09008,History,Unit Test 2,52.0,100,2026-03-15
+R09008,History,Midterm,66.9,100,2026-06-10
+R09008,History,Final Exam,66.8,100,2026-09-25
+R09009,Mathematics,Unit Test 1,86.3,100,2026-01-20
+R09009,Mathematics,Unit Test 2,99.5,100,2026-03-15
+R09009,Mathematics,Midterm,95.6,100,2026-06-10
+R09009,Mathematics,Final Exam,100,100,2026-09-25
+R09009,Science,Unit Test 1,99.6,100,2026-01-20
+R09009,Science,Unit Test 2,99.7,100,2026-03-15
+R09009,Science,Midterm,100,100,2026-06-10
+R09009,Science,Final Exam,90.2,100,2026-09-25
+R09009,English,Unit Test 1,93.3,100,2026-01-20
+R09009,English,Unit Test 2,93.6,100,2026-03-15
+R09009,English,Midterm,91.9,100,2026-06-10
+R09009,English,Final Exam,95.4,100,2026-09-25
+R09009,History,Unit Test 1,68.3,100,2026-01-20
+R09009,History,Unit Test 2,69.5,100,2026-03-15
+R09009,History,Midterm,73.2,100,2026-06-10
+R09009,History,Final Exam,70.3,100,2026-09-25
+R09010,Mathematics,Unit Test 1,53.0,100,2026-01-20
+R09010,Mathematics,Unit Test 2,67.4,100,2026-03-15
+R09010,Mathematics,Midterm,66.8,100,2026-06-10
+R09010,Mathematics,Final Exam,66.4,100,2026-09-25
+R09010,Science,Unit Test 1,57.4,100,2026-01-20
+R09010,Science,Unit Test 2,65.5,100,2026-03-15
+R09010,Science,Midterm,70.9,100,2026-06-10
+R09010,Science,Final Exam,63.1,100,2026-09-25
+R09010,English,Unit Test 1,66.2,100,2026-01-20
+R09010,English,Unit Test 2,72.2,100,2026-03-15
+R09010,English,Midterm,72.7,100,2026-06-10
+R09010,English,Final Exam,67.3,100,2026-09-25
+R09010,History,Unit Test 1,38.4,100,2026-01-20
+R09010,History,Unit Test 2,45.8,100,2026-03-15
+R09010,History,Midterm,45.9,100,2026-06-10
+R09010,History,Final Exam,38.6,100,2026-09-25
+R09011,Mathematics,Unit Test 1,60.3,100,2026-01-20
+R09011,Mathematics,Unit Test 2,64.1,100,2026-03-15
+R09011,Mathematics,Midterm,56.6,100,2026-06-10
+R09011,Mathematics,Final Exam,59.2,100,2026-09-25
+R09011,Science,Unit Test 1,65.8,100,2026-01-20
+R09011,Science,Unit Test 2,62.9,100,2026-03-15
+R09011,Science,Midterm,71.3,100,2026-06-10
+R09011,Science,Final Exam,61.9,100,2026-09-25
+R09011,English,Unit Test 1,66.7,100,2026-01-20
+R09011,English,Unit Test 2,72.1,100,2026-03-15
+R09011,English,Midterm,59.5,100,2026-06-10
+R09011,English,Final Exam,64.4,100,2026-09-25
+R09011,History,Unit Test 1,38.0,100,2026-01-20
+R09011,History,Unit Test 2,43.7,100,2026-03-15
+R09011,History,Midterm,50.5,100,2026-06-10
+R09011,History,Final Exam,41.4,100,2026-09-25
+R09012,Mathematics,Unit Test 1,64.1,100,2026-01-20
+R09012,Mathematics,Unit Test 2,51.9,100,2026-03-15
+R09012,Mathematics,Midterm,64.6,100,2026-06-10
+R09012,Mathematics,Final Exam,54.5,100,2026-09-25
+R09012,Science,Unit Test 1,58.5,100,2026-01-20
+R09012,Science,Unit Test 2,57.6,100,2026-03-15
+R09012,Science,Midterm,67.4,100,2026-06-10
+R09012,Science,Final Exam,56.8,100,2026-09-25
+R09012,English,Unit Test 1,56.2,100,2026-01-20
+R09012,English,Unit Test 2,55.7,100,2026-03-15
+R09012,English,Midterm,64.1,100,2026-06-10
+R09012,English,Final Exam,65.0,100,2026-09-25
+R09012,History,Unit Test 1,36.9,100,2026-01-20
+R09012,History,Unit Test 2,41.9,100,2026-03-15
+R09012,History,Midterm,39.6,100,2026-06-10
+R09012,History,Final Exam,44.7,100,2026-09-25
+R09013,Mathematics,Unit Test 1,39.9,100,2026-01-20
+R09013,Mathematics,Unit Test 2,46.5,100,2026-03-15
+R09013,Mathematics,Midterm,42.6,100,2026-06-10
+R09013,Mathematics,Final Exam,50.1,100,2026-09-25
+R09013,Science,Unit Test 1,49.1,100,2026-01-20
+R09013,Science,Unit Test 2,53.2,100,2026-03-15
+R09013,Science,Midterm,44.9,100,2026-06-10
+R09013,Science,Final Exam,48.9,100,2026-09-25
+R09013,English,Unit Test 1,42.5,100,2026-01-20
+R09013,English,Unit Test 2,43.5,100,2026-03-15
+R09013,English,Midterm,50.0,100,2026-06-10
+R09013,English,Final Exam,44.7,100,2026-09-25
+R09013,History,Unit Test 1,29.7,100,2026-01-20
+R09013,History,Unit Test 2,17.8,100,2026-03-15
+R09013,History,Midterm,30.0,100,2026-06-10
+R09013,History,Final Exam,31.0,100,2026-09-25
+R09014,Mathematics,Unit Test 1,65.8,100,2026-01-20
+R09014,Mathematics,Unit Test 2,54.2,100,2026-03-15
+R09014,Mathematics,Midterm,59.9,100,2026-06-10
+R09014,Mathematics,Final Exam,60.0,100,2026-09-25
+R09014,Science,Unit Test 1,65.1,100,2026-01-20
+R09014,Science,Unit Test 2,60.5,100,2026-03-15
+R09014,Science,Midterm,55.5,100,2026-06-10
+R09014,Science,Final Exam,60.4,100,2026-09-25
+R09014,English,Unit Test 1,64.7,100,2026-01-20
+R09014,English,Unit Test 2,57.7,100,2026-03-15
+R09014,English,Midterm,62.2,100,2026-06-10
+R09014,English,Final Exam,71.7,100,2026-09-25
+R09014,History,Unit Test 1,34.3,100,2026-01-20
+R09014,History,Unit Test 2,45.5,100,2026-03-15
+R09014,History,Midterm,36.3,100,2026-06-10
+R09014,History,Final Exam,41.8,100,2026-09-25
+R09015,Mathematics,Unit Test 1,50.0,100,2026-01-20
+R09015,Mathematics,Unit Test 2,61.9,100,2026-03-15
+R09015,Mathematics,Midterm,59.3,100,2026-06-10
+R09015,Mathematics,Final Exam,52.9,100,2026-09-25
+R09015,Science,Unit Test 1,57.9,100,2026-01-20
+R09015,Science,Unit Test 2,57.9,100,2026-03-15
+R09015,Science,Midterm,60.7,100,2026-06-10
+R09015,Science,Final Exam,61.8,100,2026-09-25
+R09015,English,Unit Test 1,64.6,100,2026-01-20
+R09015,English,Unit Test 2,54.4,100,2026-03-15
+R09015,English,Midterm,66.2,100,2026-06-10
+R09015,English,Final Exam,70.1,100,2026-09-25
+R09015,History,Unit Test 1,36.4,100,2026-01-20
+R09015,History,Unit Test 2,35.1,100,2026-03-15
+R09015,History,Midterm,38.9,100,2026-06-10
+R09015,History,Final Exam,43.1,100,2026-09-25
+R09016,Mathematics,Unit Test 1,62.1,100,2026-01-20
+R09016,Mathematics,Unit Test 2,61.2,100,2026-03-15
+R09016,Mathematics,Midterm,58.9,100,2026-06-10
+R09016,Mathematics,Final Exam,68.3,100,2026-09-25
+R09016,Science,Unit Test 1,64.4,100,2026-01-20
+R09016,Science,Unit Test 2,74.6,100,2026-03-15
+R09016,Science,Midterm,68.9,100,2026-06-10
+R09016,Science,Final Exam,63.0,100,2026-09-25
+R09016,English,Unit Test 1,66.4,100,2026-01-20
+R09016,English,Unit Test 2,76.7,100,2026-03-15
+R09016,English,Midterm,75.4,100,2026-06-10
+R09016,English,Final Exam,76.4,100,2026-09-25
+R09016,History,Unit Test 1,37.6,100,2026-01-20
+R09016,History,Unit Test 2,41.2,100,2026-03-15
+R09016,History,Midterm,51.5,100,2026-06-10
+R09016,History,Final Exam,41.9,100,2026-09-25
+R09017,Mathematics,Unit Test 1,77.7,100,2026-01-20
+R09017,Mathematics,Unit Test 2,74.1,100,2026-03-15
+R09017,Mathematics,Midterm,79.0,100,2026-06-10
+R09017,Mathematics,Final Exam,76.1,100,2026-09-25
+R09017,Science,Unit Test 1,86.3,100,2026-01-20
+R09017,Science,Unit Test 2,84.7,100,2026-03-15
+R09017,Science,Midterm,80.0,100,2026-06-10
+R09017,Science,Final Exam,80.5,100,2026-09-25
+R09017,English,Unit Test 1,75.7,100,2026-01-20
+R09017,English,Unit Test 2,85.9,100,2026-03-15
+R09017,English,Midterm,82.3,100,2026-06-10
+R09017,English,Final Exam,75.2,100,2026-09-25
+R09017,History,Unit Test 1,52.2,100,2026-01-20
+R09017,History,Unit Test 2,54.7,100,2026-03-15
+R09017,History,Midterm,57.6,100,2026-06-10
+R09017,History,Final Exam,59.1,100,2026-09-25
+R09018,Mathematics,Unit Test 1,61.3,100,2026-01-20
+R09018,Mathematics,Unit Test 2,65.8,100,2026-03-15
+R09018,Mathematics,Midterm,53.4,100,2026-06-10
+R09018,Mathematics,Final Exam,53.9,100,2026-09-25
+R09018,Science,Unit Test 1,61.6,100,2026-01-20
+R09018,Science,Unit Test 2,61.3,100,2026-03-15
+R09018,Science,Midterm,67.2,100,2026-06-10
+R09018,Science,Final Exam,69.3,100,2026-09-25
+R09018,English,Unit Test 1,66.3,100,2026-01-20
+R09018,English,Unit Test 2,68.0,100,2026-03-15
+R09018,English,Midterm,68.9,100,2026-06-10
+R09018,English,Final Exam,58.4,100,2026-09-25
+R09018,History,Unit Test 1,38.7,100,2026-01-20
+R09018,History,Unit Test 2,38.8,100,2026-03-15
+R09018,History,Midterm,34.1,100,2026-06-10
+R09018,History,Final Exam,37.9,100,2026-09-25
+R09019,Mathematics,Unit Test 1,61.3,100,2026-01-20
+R09019,Mathematics,Unit Test 2,69.0,100,2026-03-15
+R09019,Mathematics,Midterm,63.2,100,2026-06-10
+R09019,Mathematics,Final Exam,64.0,100,2026-09-25
+R09019,Science,Unit Test 1,77.5,100,2026-01-20
+R09019,Science,Unit Test 2,70.6,100,2026-03-15
+R09019,Science,Midterm,78.0,100,2026-06-10
+R09019,Science,Final Exam,72.6,100,2026-09-25
+R09019,English,Unit Test 1,72.9,100,2026-01-20
+R09019,English,Unit Test 2,77.6,100,2026-03-15
+R09019,English,Midterm,67.8,100,2026-06-10
+R09019,English,Final Exam,78.8,100,2026-09-25
+R09019,History,Unit Test 1,47.1,100,2026-01-20
+R09019,History,Unit Test 2,41.5,100,2026-03-15
+R09019,History,Midterm,49.5,100,2026-06-10
+R09019,History,Final Exam,42.2,100,2026-09-25
+R09020,Mathematics,Unit Test 1,55.0,100,2026-01-20
+R09020,Mathematics,Unit Test 2,55.9,100,2026-03-15
+R09020,Mathematics,Midterm,57.4,100,2026-06-10
+R09020,Mathematics,Final Exam,56.9,100,2026-09-25
+R09020,Science,Unit Test 1,50.0,100,2026-01-20
+R09020,Science,Unit Test 2,49.9,100,2026-03-15
+R09020,Science,Midterm,61.2,100,2026-06-10
+R09020,Science,Final Exam,58.7,100,2026-09-25
+R09020,English,Unit Test 1,66.5,100,2026-01-20
+R09020,English,Unit Test 2,58.2,100,2026-03-15
+R09020,English,Midterm,53.4,100,2026-06-10
+R09020,English,Final Exam,52.1,100,2026-09-25
+R09020,History,Unit Test 1,28.3,100,2026-01-20
+R09020,History,Unit Test 2,30.6,100,2026-03-15
+R09020,History,Midterm,40.1,100,2026-06-10
+R09020,History,Final Exam,36.9,100,2026-09-25
+R09021,Mathematics,Unit Test 1,97.7,100,2026-01-20
+R09021,Mathematics,Unit Test 2,98.1,100,2026-03-15
+R09021,Mathematics,Midterm,92.0,100,2026-06-10
+R09021,Mathematics,Final Exam,86.1,100,2026-09-25
+R09021,Science,Unit Test 1,90.9,100,2026-01-20
+R09021,Science,Unit Test 2,97.4,100,2026-03-15
+R09021,Science,Midterm,90.1,100,2026-06-10
+R09021,Science,Final Exam,96.1,100,2026-09-25
+R09021,English,Unit Test 1,97.9,100,2026-01-20
+R09021,English,Unit Test 2,90.2,100,2026-03-15
+R09021,English,Midterm,91.0,100,2026-06-10
+R09021,English,Final Exam,100,100,2026-09-25
+R09021,History,Unit Test 1,73.6,100,2026-01-20
+R09021,History,Unit Test 2,73.2,100,2026-03-15
+R09021,History,Midterm,72.7,100,2026-06-10
+R09021,History,Final Exam,78.6,100,2026-09-25
+R09022,Mathematics,Unit Test 1,45.8,100,2026-01-20
+R09022,Mathematics,Unit Test 2,46.4,100,2026-03-15
+R09022,Mathematics,Midterm,44.7,100,2026-06-10
+R09022,Mathematics,Final Exam,37.7,100,2026-09-25
+R09022,Science,Unit Test 1,43.2,100,2026-01-20
+R09022,Science,Unit Test 2,43.8,100,2026-03-15
+R09022,Science,Midterm,40.0,100,2026-06-10
+R09022,Science,Final Exam,49.5,100,2026-09-25
+R09022,English,Unit Test 1,55.2,100,2026-01-20
+R09022,English,Unit Test 2,56.6,100,2026-03-15
+R09022,English,Midterm,42.4,100,2026-06-10
+R09022,English,Final Exam,44.5,100,2026-09-25
+R09022,History,Unit Test 1,27.4,100,2026-01-20
+R09022,History,Unit Test 2,17.7,100,2026-03-15
+R09022,History,Midterm,21.0,100,2026-06-10
+R09022,History,Final Exam,23.8,100,2026-09-25
+R09023,Mathematics,Unit Test 1,93.6,100,2026-01-20
+R09023,Mathematics,Unit Test 2,82.1,100,2026-03-15
+R09023,Mathematics,Midterm,82.2,100,2026-06-10
+R09023,Mathematics,Final Exam,85.2,100,2026-09-25
+R09023,Science,Unit Test 1,88.9,100,2026-01-20
+R09023,Science,Unit Test 2,87.9,100,2026-03-15
+R09023,Science,Midterm,94.7,100,2026-06-10
+R09023,Science,Final Exam,88.1,100,2026-09-25
+R09023,English,Unit Test 1,87.5,100,2026-01-20
+R09023,English,Unit Test 2,100,100,2026-03-15
+R09023,English,Midterm,94.6,100,2026-06-10
+R09023,English,Final Exam,94.1,100,2026-09-25
+R09023,History,Unit Test 1,67.4,100,2026-01-20
+R09023,History,Unit Test 2,77.5,100,2026-03-15
+R09023,History,Midterm,79.0,100,2026-06-10
+R09023,History,Final Exam,64.4,100,2026-09-25
+R09024,Mathematics,Unit Test 1,52.9,100,2026-01-20
+R09024,Mathematics,Unit Test 2,52.8,100,2026-03-15
+R09024,Mathematics,Midterm,51.4,100,2026-06-10
+R09024,Mathematics,Final Exam,48.6,100,2026-09-25
+R09024,Science,Unit Test 1,52.4,100,2026-01-20
+R09024,Science,Unit Test 2,57.4,100,2026-03-15
+R09024,Science,Midterm,46.4,100,2026-06-10
+R09024,Science,Final Exam,59.9,100,2026-09-25
+R09024,English,Unit Test 1,49.4,100,2026-01-20
+R09024,English,Unit Test 2,50.7,100,2026-03-15
+R09024,English,Midterm,54.1,100,2026-06-10
+R09024,English,Final Exam,48.1,100,2026-09-25
+R09024,History,Unit Test 1,38.1,100,2026-01-20
+R09024,History,Unit Test 2,30.4,100,2026-03-15
+R09024,History,Midterm,29.8,100,2026-06-10
+R09024,History,Final Exam,29.4,100,2026-09-25
+R09025,Mathematics,Unit Test 1,92.9,100,2026-01-20
+R09025,Mathematics,Unit Test 2,84.3,100,2026-03-15
+R09025,Mathematics,Midterm,89.4,100,2026-06-10
+R09025,Mathematics,Final Exam,94.3,100,2026-09-25
+R09025,Science,Unit Test 1,89.7,100,2026-01-20
+R09025,Science,Unit Test 2,97.6,100,2026-03-15
+R09025,Science,Midterm,91.8,100,2026-06-10
+R09025,Science,Final Exam,89.2,100,2026-09-25
+R09025,English,Unit Test 1,92.4,100,2026-01-20
+R09025,English,Unit Test 2,90.5,100,2026-03-15
+R09025,English,Midterm,91.9,100,2026-06-10
+R09025,English,Final Exam,89.4,100,2026-09-25
+R09025,History,Unit Test 1,61.4,100,2026-01-20
+R09025,History,Unit Test 2,73.8,100,2026-03-15
+R09025,History,Midterm,64.8,100,2026-06-10
+R09025,History,Final Exam,63.0,100,2026-09-25
+R09026,Mathematics,Unit Test 1,36.9,100,2026-01-20
+R09026,Mathematics,Unit Test 2,42.5,100,2026-03-15
+R09026,Mathematics,Midterm,46.4,100,2026-06-10
+R09026,Mathematics,Final Exam,42.7,100,2026-09-25
+R09026,Science,Unit Test 1,45.3,100,2026-01-20
+R09026,Science,Unit Test 2,50.5,100,2026-03-15
+R09026,Science,Midterm,41.6,100,2026-06-10
+R09026,Science,Final Exam,43.7,100,2026-09-25
+R09026,English,Unit Test 1,43.3,100,2026-01-20
+R09026,English,Unit Test 2,46.3,100,2026-03-15
+R09026,English,Midterm,49.9,100,2026-06-10
+R09026,English,Final Exam,49.1,100,2026-09-25
+R09026,History,Unit Test 1,20.5,100,2026-01-20
+R09026,History,Unit Test 2,23.4,100,2026-03-15
+R09026,History,Midterm,19.1,100,2026-06-10
+R09026,History,Final Exam,29.5,100,2026-09-25
+R09027,Mathematics,Unit Test 1,55.3,100,2026-01-20
+R09027,Mathematics,Unit Test 2,59.6,100,2026-03-15
+R09027,Mathematics,Midterm,60.5,100,2026-06-10
+R09027,Mathematics,Final Exam,54.0,100,2026-09-25
+R09027,Science,Unit Test 1,55.5,100,2026-01-20
+R09027,Science,Unit Test 2,64.3,100,2026-03-15
+R09027,Science,Midterm,57.1,100,2026-06-10
+R09027,Science,Final Exam,55.0,100,2026-09-25
+R09027,English,Unit Test 1,58.7,100,2026-01-20
+R09027,English,Unit Test 2,52.5,100,2026-03-15
+R09027,English,Midterm,62.5,100,2026-06-10
+R09027,English,Final Exam,61.3,100,2026-09-25
+R09027,History,Unit Test 1,28.0,100,2026-01-20
+R09027,History,Unit Test 2,40.1,100,2026-03-15
+R09027,History,Midterm,38.3,100,2026-06-10
+R09027,History,Final Exam,38.7,100,2026-09-25
+R09028,Mathematics,Unit Test 1,81.1,100,2026-01-20
+R09028,Mathematics,Unit Test 2,92.1,100,2026-03-15
+R09028,Mathematics,Midterm,83.0,100,2026-06-10
+R09028,Mathematics,Final Exam,80.9,100,2026-09-25
+R09028,Science,Unit Test 1,96.0,100,2026-01-20
+R09028,Science,Unit Test 2,95.8,100,2026-03-15
+R09028,Science,Midterm,97.1,100,2026-06-10
+R09028,Science,Final Exam,88.3,100,2026-09-25
+R09028,English,Unit Test 1,89.6,100,2026-01-20
+R09028,English,Unit Test 2,100,100,2026-03-15
+R09028,English,Midterm,87.7,100,2026-06-10
+R09028,English,Final Exam,100,100,2026-09-25
+R09028,History,Unit Test 1,75.5,100,2026-01-20
+R09028,History,Unit Test 2,74.8,100,2026-03-15
+R09028,History,Midterm,65.7,100,2026-06-10
+R09028,History,Final Exam,74.1,100,2026-09-25
+R09029,Mathematics,Unit Test 1,40.8,100,2026-01-20
+R09029,Mathematics,Unit Test 2,44.0,100,2026-03-15
+R09029,Mathematics,Midterm,52.4,100,2026-06-10
+R09029,Mathematics,Final Exam,45.7,100,2026-09-25
+R09029,Science,Unit Test 1,49.0,100,2026-01-20
+R09029,Science,Unit Test 2,56.9,100,2026-03-15
+R09029,Science,Midterm,50.8,100,2026-06-10
+R09029,Science,Final Exam,53.4,100,2026-09-25
+R09029,English,Unit Test 1,55.4,100,2026-01-20
+R09029,English,Unit Test 2,59.2,100,2026-03-15
+R09029,English,Midterm,60.3,100,2026-06-10
+R09029,English,Final Exam,48.2,100,2026-09-25
+R09029,History,Unit Test 1,27.2,100,2026-01-20
+R09029,History,Unit Test 2,34.1,100,2026-03-15
+R09029,History,Midterm,32.4,100,2026-06-10
+R09029,History,Final Exam,35.7,100,2026-09-25
+R10001,Mathematics,Unit Test 1,73.5,100,2026-01-20
+R10001,Mathematics,Unit Test 2,84.3,100,2026-03-15
+R10001,Mathematics,Midterm,80.5,100,2026-06-10
+R10001,Mathematics,Final Exam,89.1,100,2026-09-25
+R10001,Science,Unit Test 1,83.5,100,2026-01-20
+R10001,Science,Unit Test 2,91.6,100,2026-03-15
+R10001,Science,Midterm,78.6,100,2026-06-10
+R10001,Science,Final Exam,81.7,100,2026-09-25
+R10001,English,Unit Test 1,83.4,100,2026-01-20
+R10001,English,Unit Test 2,88.8,100,2026-03-15
+R10001,English,Midterm,82.6,100,2026-06-10
+R10001,English,Final Exam,89.9,100,2026-09-25
+R10001,History,Unit Test 1,61.6,100,2026-01-20
+R10001,History,Unit Test 2,64.8,100,2026-03-15
+R10001,History,Midterm,62.0,100,2026-06-10
+R10001,History,Final Exam,67.2,100,2026-09-25
+R10002,Mathematics,Unit Test 1,93.2,100,2026-01-20
+R10002,Mathematics,Unit Test 2,94.5,100,2026-03-15
+R10002,Mathematics,Midterm,81.6,100,2026-06-10
+R10002,Mathematics,Final Exam,74.8,100,2026-09-25
+R10002,Science,Unit Test 1,100,100,2026-01-20
+R10002,Science,Unit Test 2,95.8,100,2026-03-15
+R10002,Science,Midterm,80.4,100,2026-06-10
+R10002,Science,Final Exam,76.7,100,2026-09-25
+R10002,English,Unit Test 1,100,100,2026-01-20
+R10002,English,Unit Test 2,100,100,2026-03-15
+R10002,English,Midterm,89.4,100,2026-06-10
+R10002,English,Final Exam,79.9,100,2026-09-25
+R10002,History,Unit Test 1,87.7,100,2026-01-20
+R10002,History,Unit Test 2,66.5,100,2026-03-15
+R10002,History,Midterm,66.9,100,2026-06-10
+R10002,History,Final Exam,57.2,100,2026-09-25
+R10003,Mathematics,Unit Test 1,92.8,100,2026-01-20
+R10003,Mathematics,Unit Test 2,92.4,100,2026-03-15
+R10003,Mathematics,Midterm,87.8,100,2026-06-10
+R10003,Mathematics,Final Exam,89.6,100,2026-09-25
+R10003,Science,Unit Test 1,98.0,100,2026-01-20
+R10003,Science,Unit Test 2,93.3,100,2026-03-15
+R10003,Science,Midterm,83.0,100,2026-06-10
+R10003,Science,Final Exam,87.5,100,2026-09-25
+R10003,English,Unit Test 1,96.9,100,2026-01-20
+R10003,English,Unit Test 2,90.0,100,2026-03-15
+R10003,English,Midterm,99.0,100,2026-06-10
+R10003,English,Final Exam,91.1,100,2026-09-25
+R10003,History,Unit Test 1,72.3,100,2026-01-20
+R10003,History,Unit Test 2,76.4,100,2026-03-15
+R10003,History,Midterm,70.3,100,2026-06-10
+R10003,History,Final Exam,64.0,100,2026-09-25
+R10004,Mathematics,Unit Test 1,77.0,100,2026-01-20
+R10004,Mathematics,Unit Test 2,74.1,100,2026-03-15
+R10004,Mathematics,Midterm,83.7,100,2026-06-10
+R10004,Mathematics,Final Exam,75.6,100,2026-09-25
+R10004,Science,Unit Test 1,78.0,100,2026-01-20
+R10004,Science,Unit Test 2,80.6,100,2026-03-15
+R10004,Science,Midterm,83.5,100,2026-06-10
+R10004,Science,Final Exam,86.0,100,2026-09-25
+R10004,English,Unit Test 1,84.5,100,2026-01-20
+R10004,English,Unit Test 2,82.7,100,2026-03-15
+R10004,English,Midterm,85.4,100,2026-06-10
+R10004,English,Final Exam,77.8,100,2026-09-25
+R10004,History,Unit Test 1,61.3,100,2026-01-20
+R10004,History,Unit Test 2,64.1,100,2026-03-15
+R10004,History,Midterm,63.0,100,2026-06-10
+R10004,History,Final Exam,58.4,100,2026-09-25
+R10005,Mathematics,Unit Test 1,87.0,100,2026-01-20
+R10005,Mathematics,Unit Test 2,99.2,100,2026-03-15
+R10005,Mathematics,Midterm,97.1,100,2026-06-10
+R10005,Mathematics,Final Exam,92.9,100,2026-09-25
+R10005,Science,Unit Test 1,90.7,100,2026-01-20
+R10005,Science,Unit Test 2,90.5,100,2026-03-15
+R10005,Science,Midterm,100,100,2026-06-10
+R10005,Science,Final Exam,91.7,100,2026-09-25
+R10005,English,Unit Test 1,94.1,100,2026-01-20
+R10005,English,Unit Test 2,100,100,2026-03-15
+R10005,English,Midterm,92.6,100,2026-06-10
+R10005,English,Final Exam,95.5,100,2026-09-25
+R10005,History,Unit Test 1,67.4,100,2026-01-20
+R10005,History,Unit Test 2,76.1,100,2026-03-15
+R10005,History,Midterm,68.1,100,2026-06-10
+R10005,History,Final Exam,76.9,100,2026-09-25
+R10006,Mathematics,Unit Test 1,60.9,100,2026-01-20
+R10006,Mathematics,Unit Test 2,60.9,100,2026-03-15
+R10006,Mathematics,Midterm,64.4,100,2026-06-10
+R10006,Mathematics,Final Exam,53.2,100,2026-09-25
+R10006,Science,Unit Test 1,68.2,100,2026-01-20
+R10006,Science,Unit Test 2,59.3,100,2026-03-15
+R10006,Science,Midterm,67.4,100,2026-06-10
+R10006,Science,Final Exam,68.3,100,2026-09-25
+R10006,English,Unit Test 1,61.3,100,2026-01-20
+R10006,English,Unit Test 2,70.5,100,2026-03-15
+R10006,English,Midterm,68.5,100,2026-06-10
+R10006,English,Final Exam,63.0,100,2026-09-25
+R10006,History,Unit Test 1,45.2,100,2026-01-20
+R10006,History,Unit Test 2,37.0,100,2026-03-15
+R10006,History,Midterm,41.9,100,2026-06-10
+R10006,History,Final Exam,50.2,100,2026-09-25
+R10007,Mathematics,Unit Test 1,71.4,100,2026-01-20
+R10007,Mathematics,Unit Test 2,63.1,100,2026-03-15
+R10007,Mathematics,Midterm,76.3,100,2026-06-10
+R10007,Mathematics,Final Exam,74.0,100,2026-09-25
+R10007,Science,Unit Test 1,71.1,100,2026-01-20
+R10007,Science,Unit Test 2,67.9,100,2026-03-15
+R10007,Science,Midterm,75.6,100,2026-06-10
+R10007,Science,Final Exam,64.8,100,2026-09-25
+R10007,English,Unit Test 1,74.4,100,2026-01-20
+R10007,English,Unit Test 2,67.3,100,2026-03-15
+R10007,English,Midterm,80.9,100,2026-06-10
+R10007,English,Final Exam,71.4,100,2026-09-25
+R10007,History,Unit Test 1,44.4,100,2026-01-20
+R10007,History,Unit Test 2,47.5,100,2026-03-15
+R10007,History,Midterm,58.0,100,2026-06-10
+R10007,History,Final Exam,45.2,100,2026-09-25
+R10008,Mathematics,Unit Test 1,66.5,100,2026-01-20
+R10008,Mathematics,Unit Test 2,68.4,100,2026-03-15
+R10008,Mathematics,Midterm,64.0,100,2026-06-10
+R10008,Mathematics,Final Exam,68.3,100,2026-09-25
+R10008,Science,Unit Test 1,64.1,100,2026-01-20
+R10008,Science,Unit Test 2,70.8,100,2026-03-15
+R10008,Science,Midterm,79.0,100,2026-06-10
+R10008,Science,Final Exam,71.1,100,2026-09-25
+R10008,English,Unit Test 1,77.3,100,2026-01-20
+R10008,English,Unit Test 2,70.7,100,2026-03-15
+R10008,English,Midterm,77.2,100,2026-06-10
+R10008,English,Final Exam,69.6,100,2026-09-25
+R10008,History,Unit Test 1,51.7,100,2026-01-20
+R10008,History,Unit Test 2,56.7,100,2026-03-15
+R10008,History,Midterm,49.2,100,2026-06-10
+R10008,History,Final Exam,53.9,100,2026-09-25
+R10009,Mathematics,Unit Test 1,51.3,100,2026-01-20
+R10009,Mathematics,Unit Test 2,59.9,100,2026-03-15
+R10009,Mathematics,Midterm,65.6,100,2026-06-10
+R10009,Mathematics,Final Exam,76.8,100,2026-09-25
+R10009,Science,Unit Test 1,60.0,100,2026-01-20
+R10009,Science,Unit Test 2,69.9,100,2026-03-15
+R10009,Science,Midterm,79.4,100,2026-06-10
+R10009,Science,Final Exam,86.6,100,2026-09-25
+R10009,English,Unit Test 1,53.4,100,2026-01-20
+R10009,English,Unit Test 2,72.2,100,2026-03-15
+R10009,English,Midterm,70.6,100,2026-06-10
+R10009,English,Final Exam,84.5,100,2026-09-25
+R10009,History,Unit Test 1,30.5,100,2026-01-20
+R10009,History,Unit Test 2,42.1,100,2026-03-15
+R10009,History,Midterm,61.6,100,2026-06-10
+R10009,History,Final Exam,62.6,100,2026-09-25
+R10010,Mathematics,Unit Test 1,63.0,100,2026-01-20
+R10010,Mathematics,Unit Test 2,59.6,100,2026-03-15
+R10010,Mathematics,Midterm,50.3,100,2026-06-10
+R10010,Mathematics,Final Exam,60.1,100,2026-09-25
+R10010,Science,Unit Test 1,57.6,100,2026-01-20
+R10010,Science,Unit Test 2,62.5,100,2026-03-15
+R10010,Science,Midterm,58.7,100,2026-06-10
+R10010,Science,Final Exam,63.0,100,2026-09-25
+R10010,English,Unit Test 1,60.3,100,2026-01-20
+R10010,English,Unit Test 2,58.3,100,2026-03-15
+R10010,English,Midterm,56.8,100,2026-06-10
+R10010,English,Final Exam,69.4,100,2026-09-25
+R10010,History,Unit Test 1,44.0,100,2026-01-20
+R10010,History,Unit Test 2,34.7,100,2026-03-15
+R10010,History,Midterm,31.6,100,2026-06-10
+R10010,History,Final Exam,32.4,100,2026-09-25
+R10011,Mathematics,Unit Test 1,58.8,100,2026-01-20
+R10011,Mathematics,Unit Test 2,60.6,100,2026-03-15
+R10011,Mathematics,Midterm,61.9,100,2026-06-10
+R10011,Mathematics,Final Exam,52.4,100,2026-09-25
+R10011,Science,Unit Test 1,50.7,100,2026-01-20
+R10011,Science,Unit Test 2,53.4,100,2026-03-15
+R10011,Science,Midterm,56.7,100,2026-06-10
+R10011,Science,Final Exam,61.6,100,2026-09-25
+R10011,English,Unit Test 1,67.8,100,2026-01-20
+R10011,English,Unit Test 2,61.5,100,2026-03-15
+R10011,English,Midterm,61.9,100,2026-06-10
+R10011,English,Final Exam,54.2,100,2026-09-25
+R10011,History,Unit Test 1,31.5,100,2026-01-20
+R10011,History,Unit Test 2,30.1,100,2026-03-15
+R10011,History,Midterm,38.1,100,2026-06-10
+R10011,History,Final Exam,34.3,100,2026-09-25
+R10012,Mathematics,Unit Test 1,91.2,100,2026-01-20
+R10012,Mathematics,Unit Test 2,89.2,100,2026-03-15
+R10012,Mathematics,Midterm,83.2,100,2026-06-10
+R10012,Mathematics,Final Exam,79.1,100,2026-09-25
+R10012,Science,Unit Test 1,85.5,100,2026-01-20
+R10012,Science,Unit Test 2,80.1,100,2026-03-15
+R10012,Science,Midterm,89.3,100,2026-06-10
+R10012,Science,Final Exam,92.9,100,2026-09-25
+R10012,English,Unit Test 1,89.8,100,2026-01-20
+R10012,English,Unit Test 2,83.9,100,2026-03-15
+R10012,English,Midterm,82.7,100,2026-06-10
+R10012,English,Final Exam,82.5,100,2026-09-25
+R10012,History,Unit Test 1,68.9,100,2026-01-20
+R10012,History,Unit Test 2,71.8,100,2026-03-15
+R10012,History,Midterm,58.6,100,2026-06-10
+R10012,History,Final Exam,57.7,100,2026-09-25
+R10013,Mathematics,Unit Test 1,55.7,100,2026-01-20
+R10013,Mathematics,Unit Test 2,43.3,100,2026-03-15
+R10013,Mathematics,Midterm,52.0,100,2026-06-10
+R10013,Mathematics,Final Exam,46.5,100,2026-09-25
+R10013,Science,Unit Test 1,44.5,100,2026-01-20
+R10013,Science,Unit Test 2,57.3,100,2026-03-15
+R10013,Science,Midterm,55.3,100,2026-06-10
+R10013,Science,Final Exam,53.5,100,2026-09-25
+R10013,English,Unit Test 1,54.0,100,2026-01-20
+R10013,English,Unit Test 2,55.1,100,2026-03-15
+R10013,English,Midterm,54.7,100,2026-06-10
+R10013,English,Final Exam,53.3,100,2026-09-25
+R10013,History,Unit Test 1,31.0,100,2026-01-20
+R10013,History,Unit Test 2,32.5,100,2026-03-15
+R10013,History,Midterm,24.9,100,2026-06-10
+R10013,History,Final Exam,28.9,100,2026-09-25
+R10014,Mathematics,Unit Test 1,90.8,100,2026-01-20
+R10014,Mathematics,Unit Test 2,82.3,100,2026-03-15
+R10014,Mathematics,Midterm,94.0,100,2026-06-10
+R10014,Mathematics,Final Exam,92.6,100,2026-09-25
+R10014,Science,Unit Test 1,90.3,100,2026-01-20
+R10014,Science,Unit Test 2,95.6,100,2026-03-15
+R10014,Science,Midterm,94.1,100,2026-06-10
+R10014,Science,Final Exam,91.8,100,2026-09-25
+R10014,English,Unit Test 1,92.9,100,2026-01-20
+R10014,English,Unit Test 2,97.5,100,2026-03-15
+R10014,English,Midterm,89.2,100,2026-06-10
+R10014,English,Final Exam,100,100,2026-09-25
+R10014,History,Unit Test 1,71.5,100,2026-01-20
+R10014,History,Unit Test 2,73.2,100,2026-03-15
+R10014,History,Midterm,76.6,100,2026-06-10
+R10014,History,Final Exam,66.6,100,2026-09-25
+R10015,Mathematics,Unit Test 1,57.2,100,2026-01-20
+R10015,Mathematics,Unit Test 2,56.4,100,2026-03-15
+R10015,Mathematics,Midterm,47.7,100,2026-06-10
+R10015,Mathematics,Final Exam,54.6,100,2026-09-25
+R10015,Science,Unit Test 1,58.2,100,2026-01-20
+R10015,Science,Unit Test 2,64.4,100,2026-03-15
+R10015,Science,Midterm,55.1,100,2026-06-10
+R10015,Science,Final Exam,53.2,100,2026-09-25
+R10015,English,Unit Test 1,58.4,100,2026-01-20
+R10015,English,Unit Test 2,55.5,100,2026-03-15
+R10015,English,Midterm,55.0,100,2026-06-10
+R10015,English,Final Exam,66.8,100,2026-09-25
+R10015,History,Unit Test 1,30.6,100,2026-01-20
+R10015,History,Unit Test 2,39.3,100,2026-03-15
+R10015,History,Midterm,30.9,100,2026-06-10
+R10015,History,Final Exam,40.7,100,2026-09-25
+R10016,Mathematics,Unit Test 1,41.4,100,2026-01-20
+R10016,Mathematics,Unit Test 2,34.0,100,2026-03-15
+R10016,Mathematics,Midterm,41.7,100,2026-06-10
+R10016,Mathematics,Final Exam,42.3,100,2026-09-25
+R10016,Science,Unit Test 1,38.6,100,2026-01-20
+R10016,Science,Unit Test 2,42.3,100,2026-03-15
+R10016,Science,Midterm,43.6,100,2026-06-10
+R10016,Science,Final Exam,46.1,100,2026-09-25
+R10016,English,Unit Test 1,48.7,100,2026-01-20
+R10016,English,Unit Test 2,51.5,100,2026-03-15
+R10016,English,Midterm,46.0,100,2026-06-10
+R10016,English,Final Exam,50.6,100,2026-09-25
+R10016,History,Unit Test 1,23.8,100,2026-01-20
+R10016,History,Unit Test 2,25.8,100,2026-03-15
+R10016,History,Midterm,15.1,100,2026-06-10
+R10016,History,Final Exam,21.0,100,2026-09-25
+R10017,Mathematics,Unit Test 1,43.2,100,2026-01-20
+R10017,Mathematics,Unit Test 2,48.5,100,2026-03-15
+R10017,Mathematics,Midterm,50.2,100,2026-06-10
+R10017,Mathematics,Final Exam,45.1,100,2026-09-25
+R10017,Science,Unit Test 1,54.4,100,2026-01-20
+R10017,Science,Unit Test 2,47.3,100,2026-03-15
+R10017,Science,Midterm,46.4,100,2026-06-10
+R10017,Science,Final Exam,50.0,100,2026-09-25
+R10017,English,Unit Test 1,49.8,100,2026-01-20
+R10017,English,Unit Test 2,56.5,100,2026-03-15
+R10017,English,Midterm,44.1,100,2026-06-10
+R10017,English,Final Exam,48.6,100,2026-09-25
+R10017,History,Unit Test 1,18.5,100,2026-01-20
+R10017,History,Unit Test 2,23.0,100,2026-03-15
+R10017,History,Midterm,26.9,100,2026-06-10
+R10017,History,Final Exam,23.5,100,2026-09-25
+R10018,Mathematics,Unit Test 1,45.6,100,2026-01-20
+R10018,Mathematics,Unit Test 2,45.5,100,2026-03-15
+R10018,Mathematics,Midterm,56.1,100,2026-06-10
+R10018,Mathematics,Final Exam,60.1,100,2026-09-25
+R10018,Science,Unit Test 1,56.2,100,2026-01-20
+R10018,Science,Unit Test 2,50.8,100,2026-03-15
+R10018,Science,Midterm,51.0,100,2026-06-10
+R10018,Science,Final Exam,63.4,100,2026-09-25
+R10018,English,Unit Test 1,52.3,100,2026-01-20
+R10018,English,Unit Test 2,66.7,100,2026-03-15
+R10018,English,Midterm,54.1,100,2026-06-10
+R10018,English,Final Exam,52.7,100,2026-09-25
+R10018,History,Unit Test 1,38.5,100,2026-01-20
+R10018,History,Unit Test 2,32.5,100,2026-03-15
+R10018,History,Midterm,32.7,100,2026-06-10
+R10018,History,Final Exam,40.3,100,2026-09-25
+R10019,Mathematics,Unit Test 1,77.5,100,2026-01-20
+R10019,Mathematics,Unit Test 2,76.4,100,2026-03-15
+R10019,Mathematics,Midterm,64.9,100,2026-06-10
+R10019,Mathematics,Final Exam,68.8,100,2026-09-25
+R10019,Science,Unit Test 1,72.5,100,2026-01-20
+R10019,Science,Unit Test 2,76.9,100,2026-03-15
+R10019,Science,Midterm,77.1,100,2026-06-10
+R10019,Science,Final Exam,74.4,100,2026-09-25
+R10019,English,Unit Test 1,78.5,100,2026-01-20
+R10019,English,Unit Test 2,83.7,100,2026-03-15
+R10019,English,Midterm,76.3,100,2026-06-10
+R10019,English,Final Exam,76.4,100,2026-09-25
+R10019,History,Unit Test 1,51.9,100,2026-01-20
+R10019,History,Unit Test 2,56.3,100,2026-03-15
+R10019,History,Midterm,47.2,100,2026-06-10
+R10019,History,Final Exam,61.2,100,2026-09-25
+R10020,Mathematics,Unit Test 1,46.6,100,2026-01-20
+R10020,Mathematics,Unit Test 2,48.3,100,2026-03-15
+R10020,Mathematics,Midterm,53.8,100,2026-06-10
+R10020,Mathematics,Final Exam,43.0,100,2026-09-25
+R10020,Science,Unit Test 1,62.5,100,2026-01-20
+R10020,Science,Unit Test 2,53.7,100,2026-03-15
+R10020,Science,Midterm,59.3,100,2026-06-10
+R10020,Science,Final Exam,54.5,100,2026-09-25
+R10020,English,Unit Test 1,49.9,100,2026-01-20
+R10020,English,Unit Test 2,52.8,100,2026-03-15
+R10020,English,Midterm,51.1,100,2026-06-10
+R10020,English,Final Exam,63.6,100,2026-09-25
+R10020,History,Unit Test 1,38.7,100,2026-01-20
+R10020,History,Unit Test 2,35.4,100,2026-03-15
+R10020,History,Midterm,38.1,100,2026-06-10
+R10020,History,Final Exam,34.1,100,2026-09-25
+R10021,Mathematics,Unit Test 1,49.1,100,2026-01-20
+R10021,Mathematics,Unit Test 2,61.0,100,2026-03-15
+R10021,Mathematics,Midterm,57.3,100,2026-06-10
+R10021,Mathematics,Final Exam,49.4,100,2026-09-25
+R10021,Science,Unit Test 1,56.2,100,2026-01-20
+R10021,Science,Unit Test 2,49.5,100,2026-03-15
+R10021,Science,Midterm,65.0,100,2026-06-10
+R10021,Science,Final Exam,56.9,100,2026-09-25
+R10021,English,Unit Test 1,58.8,100,2026-01-20
+R10021,English,Unit Test 2,51.6,100,2026-03-15
+R10021,English,Midterm,64.5,100,2026-06-10
+R10021,English,Final Exam,52.3,100,2026-09-25
+R10021,History,Unit Test 1,37.0,100,2026-01-20
+R10021,History,Unit Test 2,37.4,100,2026-03-15
+R10021,History,Midterm,36.7,100,2026-06-10
+R10021,History,Final Exam,40.6,100,2026-09-25
+R10022,Mathematics,Unit Test 1,52.4,100,2026-01-20
+R10022,Mathematics,Unit Test 2,48.0,100,2026-03-15
+R10022,Mathematics,Midterm,44.1,100,2026-06-10
+R10022,Mathematics,Final Exam,40.6,100,2026-09-25
+R10022,Science,Unit Test 1,56.3,100,2026-01-20
+R10022,Science,Unit Test 2,49.2,100,2026-03-15
+R10022,Science,Midterm,46.7,100,2026-06-10
+R10022,Science,Final Exam,49.4,100,2026-09-25
+R10022,English,Unit Test 1,47.9,100,2026-01-20
+R10022,English,Unit Test 2,45.0,100,2026-03-15
+R10022,English,Midterm,52.9,100,2026-06-10
+R10022,English,Final Exam,46.3,100,2026-09-25
+R10022,History,Unit Test 1,32.0,100,2026-01-20
+R10022,History,Unit Test 2,30.6,100,2026-03-15
+R10022,History,Midterm,24.2,100,2026-06-10
+R10022,History,Final Exam,26.4,100,2026-09-25
+R10023,Mathematics,Unit Test 1,45.7,100,2026-01-20
+R10023,Mathematics,Unit Test 2,35.7,100,2026-03-15
+R10023,Mathematics,Midterm,36.0,100,2026-06-10
+R10023,Mathematics,Final Exam,38.4,100,2026-09-25
+R10023,Science,Unit Test 1,38.3,100,2026-01-20
+R10023,Science,Unit Test 2,38.6,100,2026-03-15
+R10023,Science,Midterm,48.7,100,2026-06-10
+R10023,Science,Final Exam,44.4,100,2026-09-25
+R10023,English,Unit Test 1,46.8,100,2026-01-20
+R10023,English,Unit Test 2,48.3,100,2026-03-15
+R10023,English,Midterm,39.0,100,2026-06-10
+R10023,English,Final Exam,42.8,100,2026-09-25
+R10023,History,Unit Test 1,13.7,100,2026-01-20
+R10023,History,Unit Test 2,28.5,100,2026-03-15
+R10023,History,Midterm,18.4,100,2026-06-10
+R10023,History,Final Exam,21.8,100,2026-09-25
+R10024,Mathematics,Unit Test 1,61.5,100,2026-01-20
+R10024,Mathematics,Unit Test 2,60.3,100,2026-03-15
+R10024,Mathematics,Midterm,57.2,100,2026-06-10
+R10024,Mathematics,Final Exam,60.9,100,2026-09-25
+R10024,Science,Unit Test 1,61.0,100,2026-01-20
+R10024,Science,Unit Test 2,60.5,100,2026-03-15
+R10024,Science,Midterm,62.3,100,2026-06-10
+R10024,Science,Final Exam,61.7,100, 2026-09-25
+R10024,English,Unit Test 1,63.2,100,2026-01-20
+R10024,English,Unit Test 2,61.5,100,2026-03-15
+R10024,English,Midterm,62.4,100,2026-06-10
+R10024,English,Final Exam,60.8,100,2026-09-25
+R10024,History,Unit Test 1,42.5,100,2026-01-20
+R10024,History,Unit Test 2,41.0,100,2026-03-15
+R10024,History,Midterm,40.2,100,2026-06-10
+R10024,History,Final Exam,39.5,100,2026-09-25
