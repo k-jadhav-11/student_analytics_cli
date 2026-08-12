@@ -99,16 +99,38 @@ def plot_subject_strengths(df: pd.DataFrame, title: str = "Subject Strengths (St
     """
     Grouped bar chart: each student's strongest-subject score next to their
     weakest-subject score. df from analytics.find_subject_strengths.
+    Each bar is labeled with its subject name (vertical text inside the bar)
+    so it's clear *which* subject is strongest/weakest, not just the score.
     """
     plot_df = df.head(limit)
     x = np.arange(len(plot_df))
     width = 0.35
-    fig, ax = plt.subplots(figsize=(9, 5))
-    ax.bar(x - width / 2, plot_df["strongest_score"], width, label="Strongest Subject", color="#4CAF50")
-    ax.bar(x + width / 2, plot_df["weakest_score"], width, label="Weakest Subject", color="#F44336")
+    fig, ax = plt.subplots(figsize=(max(9, 0.5 * len(plot_df)), 6))
+    strong_bars = ax.bar(x - width / 2, plot_df["strongest_score"], width, label="Strongest Subject", color="#4CAF50")
+    weak_bars = ax.bar(x + width / 2, plot_df["weakest_score"], width, label="Weakest Subject", color="#F44336")
+
+    def _label_bars(bars, subjects):
+        for bar, subject in zip(bars, subjects):
+            height = bar.get_height()
+            ax.text(
+                bar.get_x() + bar.get_width() / 2,
+                height / 2,
+                subject,
+                ha="center",
+                va="center",
+                rotation=90,
+                fontsize=7,
+                color="white",
+                fontweight="bold",
+            )
+
+    _label_bars(strong_bars, plot_df["strongest_subject"])
+    _label_bars(weak_bars, plot_df["weakest_subject"])
+
     ax.set_xticks(x)
     ax.set_xticklabels(plot_df["student_name"], rotation=45, ha="right")
     ax.set_ylabel("Score")
+    ax.set_ylim(0, max(100, plot_df[["strongest_score", "weakest_score"]].max().max() + 10))
     ax.set_title(title)
     ax.legend()
     fig.tight_layout()

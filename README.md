@@ -159,6 +159,16 @@ On first run, choose **option 1** to create the schema and load the sample CSVs.
 Most reports will prompt `Filter by class/grade?` and/or `Filter by subject?` — leave blank for a school-wide view, or type a value (partial names like "math" work too).
 
 ---
+## Streamlit UI (alternative to the CLI)
+
+The same backend (`db_manager`, `queries`, `analytics`, `charts`) now also powers a
+Streamlit web UI — `streamlit_app.py`, at the project root. It's a second, additional
+presentation layer: `main.py` / `src/cli.py` are unchanged and still work exactly as
+before.
+
+```bash
+streamlit run streamlit_app.py
+```
 
 ## Running Tests
 
