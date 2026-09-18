@@ -1,186 +1,73 @@
-# Student Performance & Risk Analytics Platform
+# Student Performance Analytics Platform
 
-A two-sprint analytics platform for teachers and academic advisors:
+A Python-based student performance analytics platform designed for teachers and academic advisors.
 
-- **Sprint 2 — Student Performance Analytics (CLI + Streamlit):** centralizes student marks in MySQL and gives instant, query-based insights — averages, trends, outliers, percentiles — from a terminal menu or a web UI.
-- **Sprint 3 — Risk Prediction:** predicts which students are at risk of failing or withdrawing, using two real, published education datasets (UCI Student Performance, OULAD) and three trained models — CatBoost, XGBoost, and a custom PyTorch GRU sequence model — surfaced through nine interactive Streamlit pages.
+The project provides two interfaces:
 
-Built on **Python, MySQL, Pandas, NumPy, Matplotlib, scikit-learn, XGBoost, CatBoost, PyTorch, and Streamlit**.
+- **CLI (Command-Line Interface)** — a menu-driven terminal application for generating student performance reports.
+- **Streamlit Web UI** — an interactive browser-based interface with tables, charts, filters, and CSV/PNG downloads.
+
+The system stores student, subject, and marks data in **MySQL** and uses **Pandas, NumPy, and Matplotlib** for analytics and visualization.
 
 ---
 
 ## Features
 
-### Sprint 2 — Student Performance Analytics
+### Student Performance Analytics
 
-- **Data Loading** — load students, subjects, and marks from CSV into MySQL
-- **Class Average Report** — average score per subject, as a table + bar chart
-- **Top/Bottom Performers** — ranked list of highest/lowest scoring students
-- **Weak Area Detection** — flags subjects with low averages or high failure rates
-- **Grade Distribution** — histogram of scores across A–F grade bands
-- **Individual Student Report** — score trend over time, z-score vs. class, improving/declining classification
-- **Pivot Table** — student × subject matrix of average scores
-- **Percentile Ranking** — where each student stands vs. the group ("top 10%")
-- **Subject Strengths** — each student's strongest and weakest subject
-- **Improvement Leaderboard** — biggest score gains/declines, first test to last test
-- **Consistency Analysis** — steady performers vs. erratic ones (scatter plot)
-- **Outlier Detection** — auto-flags unusually high/low scorers (scatter plot)
-- **Class Comparison** — grade-vs-grade averages, overall and per-subject (heatmap)
-- **Pass Rate Summary** — % passing, grouped by subject or by class
-- **Subject Top Performers** — best student(s) in each individual subject
-- **Export** — save any report as CSV and/or PNG to `reports/`
-- **Filter by class/grade (5th–10th) and/or subject** on every relevant report, with typo-tolerant matching (e.g. typing "math" resolves to "Mathematics")
+- **Load / Seed Data** — Load students, subjects, and marks from CSV files into MySQL.
+- **Class Average Report** — Calculate average scores for each subject.
+- **Top/Bottom Performers** — Identify students with the highest and lowest average scores.
+- **Weak Area Detection** — Identify subjects with low average scores or high failure rates.
+- **Grade Distribution** — Analyze the distribution of scores across A–F grade bands.
+- **Individual Student Report** — View a student's complete marks, average score, class average, z-score, and performance trend.
+- **Pivot Table** — Generate a student × subject matrix containing average scores.
+- **Percentile Ranking** — Calculate each student's percentile relative to the selected group.
+- **Subject Strengths** — Identify each student's strongest and weakest subjects.
+- **Improvement Leaderboard** — Analyze student score improvements or declines over time.
+- **Consistency Analysis** — Measure how consistent students are in their performance.
+- **Outlier Detection** — Detect students whose average scores significantly deviate from the group.
+- **Class Comparison** — Compare average performance across different classes/grades.
+- **Pass Rate Summary** — Calculate pass rates by subject or class/grade.
+- **Subject Top Performers** — Identify the top-performing students for each subject.
+- **Export Reports** — Export generated reports as CSV files and charts as PNG images.
 
-**Chart types:** bar, horizontal/ranked bar, diverging bar, histogram, line, scatter, and heatmap.
+### Filtering
 
-Included sample dataset: **147 students across grades 5th–10th**, 4 subjects, 4 tests each (~2,352 mark records).
+Reports support filtering by:
 
-### Sprint 3 — Risk Prediction
+- Class / Grade
+- Subject
+- Individual student
+- Number of top/bottom performers
+- Outlier z-score threshold
+- Pass-rate grouping
 
-Two independent risk pipelines, each trained on a real public dataset and served through its own set of dashboard pages:
+Subject filtering also supports partial matching. For example:
 
-| Dataset | Model | Input |
-|---|---|---|
-| **UCI Student Performance** (math + Portuguese) | CatBoost | one row of features per student |
-| **OULAD** (Open University) | XGBoost | one row of aggregate features per student |
-| **OULAD** (same students) | GRU (PyTorch, custom) | full 40-week clickstream **sequence** per student |
+```text
+math
+```
 
-Streamlit pages (`Sprint 3 — Risk Prediction` in the sidebar):
+can resolve to:
 
-- **Risk Dashboard — UCI / OULAD** — every scored student, filterable by risk level, with model metadata pulled live off the loaded model object
-- **Predict Risk — New Student (UCI / OULAD)** — a form to score a hypothetical student on demand
-- **Student Time-Series Risk Explorer (GRU)** — pick a real OULAD student (sampled per outcome — Pass/Fail/Withdrawn/Distinction) or type any `id_student`; streams `studentVle.csv` for that one student's weekly click/active-day history, and shows the GRU's full-sequence risk score next to XGBoost's aggregate-feature score for the *same* student, plus a two-panel engagement/risk-trajectory chart
-- **Risk Model Performance — UCI / OULAD** — precision/recall curves, risk-score distributions, risk-level counts, and a live sampled GRU-vs-XGBoost comparison
-- **Clustering Explorer (K-Means)** — live elbow/silhouette search and PCA-projected cluster scatter, fit on demand
-- **Performance Personas** — precomputed persona labels with a risk-by-persona boxplot
+```text
+Mathematics
+```
 
 ---
 
-## Tech Stack
+## Interfaces
 
-| Tool | Role |
-|---|---|
-| **MySQL** | Sprint 2 only — stores students, subjects, and marks; JOIN + GROUP BY queries for aggregation |
-| **Pandas** | SQL/CSV → DataFrame conversion, pivot tables, feature engineering, weekly time-series aggregation |
-| **NumPy** | Mean, std dev, z-scores, trend detection (`polyfit`), grade-band binning, batched tensor construction |
-| **Matplotlib / Seaborn** | Bar charts, histograms, line charts, boxplots, PR curves |
-| **scikit-learn** | Train/test splits, K-Means, PCA, StandardScaler, precision-recall curves, silhouette score |
-| **XGBoost / CatBoost** | Gradient-boosted risk classifiers (OULAD and UCI respectively) |
-| **PyTorch** | `EngagementGRU` — a 1-layer, 32-hidden-unit GRU sequence model for OULAD weekly engagement |
-| **Streamlit** | Web UI for both sprints |
-| **Core Python** | Menu-driven CLI, input validation, error handling |
-| **python-dotenv** | Loads MySQL credentials from `.env` (never hardcoded) |
+### 1. Command-Line Interface
 
----
+The CLI provides a menu-driven interface:
 
-## Project Structure
-
-```
-student_analytics_cli/
-├── .vscode/
-├── README.md
-├── main.py                            # Sprint 2 CLI entry point
-├── streamlit_app.py                   # combined entry point -- both sprints
-├── requirements.txt
-├── .env                                # MySQL config (gitignored -- not committed)
-├── data/
-│   ├── students.csv, subjects.csv, marks.csv    # Sprint 2 sample dataset (147 students)
-│   ├── raw/
-│   │   ├── uci_data/                  # student-mat.csv, student-por.csv
-│   │   └── oulad_data/                # OULAD CSVs (~453 MB, dominated by studentVle.csv)
-│   └── processed/                     # per-dataset feature_matrix / risk_scores / personas CSVs
-├── db/
-│   ├── schema.sql                     # Sprint 2 MySQL schema
-│   └── schema_risk.sql                # reserved, currently empty -- Sprint 3 reads models/CSVs
-│                                         from disk directly, no DB involved
-├── models/                            # trained artifacts (.joblib/.txt/.pt/.json), read by src/risk_service.py
-├── notebooks/
-│   ├── uci_notebooks/                 # EDA, feature engineering, training, inference
-│   ├── oulad_notebooks/               # + GRU training/inference, catboost_info/ training logs
-│   └── shared_notebooks/              # clustering/personas, shared charts, db/CLI integration
-├── src/
-│   ├── db_config.py                   # reads MySQL credentials from .env
-│   ├── db_manager.py                  # connects to MySQL, creates schema, seeds CSVs
-│   ├── queries.py                     # raw SQL query functions, one per report
-│   ├── analytics.py                   # Pandas/NumPy stats + transforms on top of query results
-│   ├── charts.py                      # matplotlib chart generation
-│   ├── reports.py                     # CSV/PNG export with timestamped filenames
-│   ├── exceptions.py                  # DataNotFoundError / StudentNotFoundError / InvalidCSVError
-│   ├── cli.py                         # Sprint 2 terminal menu loop
-│   └── risk_service.py                # Sprint 3 -- model loading, prediction, clustering, GRU
-│                                         inference; reads models/ + data/processed/ from disk
-└── reports/                           # exported CSV/PNG from either sprint land here
-```
-
-**Note on `src/`:** this is the flat, single-file layout `risk_service.py` was originally written in — everything Sprint 3 needs (model loading, tree-model prediction, K-Means clustering, and the GRU sequence model) lives in that one file rather than split into subpackages.
-
----
-
-## Setup
-
-### 1. Prerequisites
-
-- Python 3.12
-- MySQL Server 8.0+ ([download](https://dev.mysql.com/downloads/installer/)) — **required for Sprint 2 only**; Sprint 3 reads directly from `models/` and `data/` and needs no database at all
-- The OULAD raw data already in `data/raw/oulad_data/` (~460 MB) plus `torch` for the GRU model — budget ~1 GB free disk
-
-### 2. Create a virtual environment
-
-```cmd
-py -3.12 -m venv venv
-venv\Scripts\activate        :: Windows
-source venv/bin/activate     # macOS/Linux
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Create the MySQL database and user (Sprint 2 only)
-
-Open a MySQL client (`mysql -u root -p`) and run:
-
-```sql
-CREATE DATABASE student_analytics CHARACTER SET utf8mb4;
-
-CREATE USER 'analytics_user'@'localhost' IDENTIFIED BY 'your_strong_password';
-GRANT ALL PRIVILEGES ON student_analytics.* TO 'analytics_user'@'localhost';
-FLUSH PRIVILEGES;
-```
-
-### 5. Configure credentials
-
-Create a `.env` file in the project root (gitignored, never committed):
-
-```
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=analytics_user
-DB_PASSWORD=your_strong_password
-DB_NAME=student_analytics
-```
-
-Leave these blank if you only plan to use Sprint 3 — it reads from `models/`/`data/` and never opens a database connection.
-
----
-
-## Usage
-
-### CLI (Sprint 2)
-
-```bash
-python main.py
-```
-
-On first run, choose **option 1** to create the schema and load the sample CSVs. Then explore any of the reports:
-
-```
+```text
 ==================================================
  STUDENT PERFORMANCE ANALYTICS CLI
 ==================================================
-1. Load / Seed Data from CSV
+1. Load Data from CSV
 2. Class Average Report (per subject)
 3. Top/Bottom Performers
 4. Subject-wise Weak Area Detection
@@ -200,50 +87,815 @@ On first run, choose **option 1** to create the schema and load the sample CSVs.
 --------------------------------------------------
 ```
 
-Most reports will prompt `Filter by class/grade?` and/or `Filter by subject?` — leave blank for a school-wide view, or type a value (partial names like "math" work too).
+Run the CLI with:
 
-### Streamlit UI (both sprints)
+```bash
+python main.py
+```
+
+On the first run, select:
+
+```text
+1. Load Data from CSV
+```
+
+to create the database tables and load the sample CSV data.
+
+---
+
+### 2. Streamlit Web Interface
+
+The Streamlit interface provides the same analytics through an interactive browser UI.
+
+Run:
 
 ```bash
 streamlit run streamlit_app.py
 ```
 
-This opens a browser tab with a **Module** dropdown at the top of the sidebar:
+The application provides pages for:
 
-- **Sprint 2 — Student Performance Analytics**: the same 15 reports as the CLI menu, plus **Load / Seed Data**. Filters are dropdowns instead of typed input, every chart renders inline, and each report has **Download CSV** / **Download PNG** buttons in place of the CLI's export prompt. Uses the same `.env` file as the CLI.
-- **Sprint 3 — Risk Prediction**: the nine pages described in [Features](#sprint-3--risk-prediction) above. No `.env` / MySQL needed; everything reads from `models/` and `data/`.
+1. Load / Seed Data
+2. Class Average Report
+3. Top/Bottom Performers
+4. Weak Area Detection
+5. Grade Distribution
+6. Individual Student Report
+7. Pivot Table
+8. Percentile Ranking
+9. Subject Strengths
+10. Improvement Leaderboard
+11. Consistency Analysis
+12. Outlier Detection
+13. Class Comparison
+14. Pass Rate Summary
+15. Subject Top Performers
+
+The Streamlit UI also provides:
+
+- Interactive filters
+- Data tables
+- Matplotlib visualizations
+- CSV download buttons
+- PNG chart downloads
+- Error handling for missing data and database connection problems
+
+---
+
+## Analytics
+
+### Grade Bands
+
+Scores are grouped into the following grade bands:
+
+| Grade | Score Range |
+|---|---:|
+| A | 90–100 |
+| B | 75–89 |
+| C | 60–74 |
+| D | 40–59 |
+| F | 0–39 |
+
+### Weak Subject Detection
+
+A subject is identified as weak when either:
+
+- Average score is below **55**, or
+- Failure rate is above **25%**
+
+### Pass Rate
+
+The default passing score is:
+
+```text
+35
+```
+
+### Student Trend
+
+Student performance trends are calculated using a simple linear regression slope with NumPy `polyfit`.
+
+The trend is classified as:
+
+- **Improving** — slope > 1.5
+- **Declining** — slope < -1.5
+- **Stable** — otherwise
+
+### Z-Score
+
+Individual student performance can be compared against the student's own class/grade using a z-score:
+
+```text
+z = (student_average - class_average) / class_standard_deviation
+```
+
+A student with a z-score below `-1` is flagged by the individual student report as:
+
+```text
+Consistently underperforming relative to class.
+```
+
+### Outlier Detection
+
+Outlier detection uses student average scores and a configurable z-score threshold.
+
+The default threshold is:
+
+```text
+2.0
+```
+
+The Streamlit UI allows the threshold to be adjusted between:
+
+```text
+0.5 – 5.0
+```
+
+---
+
+## Visualizations
+
+The project uses Matplotlib to generate:
+
+- Bar charts
+- Horizontal ranked bar charts
+- Histograms
+- Line charts
+- Scatter plots
+- Heatmaps
+- Subject comparison charts
+- Pass-rate charts
+- Improvement charts
+- Consistency charts
+- Outlier charts
+
+Charts can be displayed through the CLI or Streamlit interface and exported as PNG files.
+
+---
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| **Python** | Application logic and CLI |
+| **MySQL** | Persistent storage for students, subjects, and marks |
+| **Pandas** | Data manipulation, aggregation, pivot tables, and analysis |
+| **NumPy** | Statistical calculations, z-scores, trends, and numerical operations |
+| **Matplotlib** | Data visualization and chart generation |
+| **Streamlit** | Interactive web interface |
+| **mysql-connector-python** | Python-to-MySQL database connection |
+| **python-dotenv** | Loading database credentials from `.env` |
+
+---
+
+## Project Architecture
+
+The application follows a layered structure:
+
+```text
+CSV Files
+    │
+    ▼
+Database Manager
+    │
+    ▼
+MySQL Database
+    │
+    ▼
+SQL Query Layer
+    │
+    ▼
+Analytics Layer
+    │
+    ├── Statistical Analysis
+    ├── Performance Analysis
+    ├── Trend Analysis
+    ├── Percentile Analysis
+    ├── Outlier Detection
+    └── Class Comparison
+    │
+    ▼
+Presentation Layer
+    │
+    ├── CLI
+    │
+    └── Streamlit UI
+    │
+    ▼
+Reports / Charts
+```
+
+---
+
+## Project Structure
+
+```text
+student_analytics_cli/
+│
+├── .vscode/
+│   └── launch.json
+│
+├── README.md
+├── main.py
+├── streamlit_app.py
+├── requirements.txt
+├── .gitignore
+│
+├── data/
+│   ├── students.csv
+│   ├── subjects.csv
+│   └── marks.csv
+│
+├── db/
+│   └── schema.sql
+│
+├── src/
+│   ├── __init__.py
+│   ├── analytics.py
+│   ├── charts.py
+│   ├── cli.py
+│   ├── db_config.py
+│   ├── db_manager.py
+│   ├── exceptions.py
+│   ├── queries.py
+│   └── reports.py
+│
+└── reports/
+    └── exported CSV / PNG files
+```
+
+---
+
+## File Responsibilities
+
+### `main.py`
+
+Main entry point for the CLI application.
+
+Run with:
+
+```bash
+python main.py
+```
+
+---
+
+### `streamlit_app.py`
+
+Provides the Streamlit web interface.
+
+It uses the existing backend modules:
+
+```text
+src/db_manager.py
+src/queries.py
+src/analytics.py
+src/charts.py
+src/reports.py
+```
+
+Run with:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+---
+
+### `src/db_manager.py`
+
+Responsible for:
+
+- MySQL connection
+- Database initialization
+- Schema creation
+- CSV loading
+- Duplicate handling
+- Data validation
+- Checking whether data exists
+
+The CSV loaders also handle unknown student or subject references.
+
+---
+
+### `src/queries.py`
+
+Contains the SQL query layer.
+
+Responsibilities include:
+
+- Getting available classes
+- Getting available subjects
+- Calculating class averages
+- Calculating student averages
+- Finding top/bottom performers
+- Calculating subject failure rates
+- Retrieving student marks
+- Finding students
+- Retrieving student scores over time
+
+---
+
+### `src/analytics.py`
+
+Contains the data analysis and statistical logic.
+
+Responsibilities include:
+
+- Weak subject detection
+- Grade-band calculation
+- Z-score calculation
+- Trend classification
+- Pivot-table generation
+- Class statistics
+- Percentile ranking
+- Improvement analysis
+- Consistency analysis
+- Outlier detection
+- Class comparison
+- Pass-rate calculation
+- Subject ranking
+
+---
+
+### `src/charts.py`
+
+Contains Matplotlib chart-generation functions.
+
+Each chart function returns a Matplotlib `Figure`, allowing the same chart to be:
+
+- Displayed in the application
+- Exported as PNG
+
+---
+
+### `src/reports.py`
+
+Responsible for report exports.
+
+Supported formats:
+
+```text
+CSV
+PNG
+```
+
+Exported files are stored in:
+
+```text
+reports/
+```
+
+Filenames include timestamps to prevent previous reports from being overwritten.
+
+---
+
+### `src/cli.py`
+
+Contains the complete terminal interface, including:
+
+- Menu handling
+- User input
+- Filters
+- Report generation
+- Error handling
+- Export prompts
+
+---
+
+### `src/db_config.py`
+
+Loads MySQL configuration from environment variables using `.env`.
+
+Database credentials are not hardcoded in the source code.
+
+---
+
+### `src/exceptions.py`
+
+Defines application-specific exceptions such as:
+
+```text
+DataNotFoundError
+StudentNotFoundError
+InvalidCSVError
+```
+
+---
+
+## Database Design
+
+The project uses three main MySQL tables:
+
+```text
+students
+    │
+    │ student_id
+    ▼
+marks
+    │
+    │ subject_id
+    ▼
+subjects
+```
+
+### Students
+
+```text
+students
+├── student_id
+├── name
+├── roll_number
+└── class_name
+```
+
+### Subjects
+
+```text
+subjects
+├── subject_id
+└── subject_name
+```
+
+### Marks
+
+```text
+marks
+├── mark_id
+├── student_id
+├── subject_id
+├── test_name
+├── score
+├── max_score
+└── test_date
+```
+
+Foreign keys connect marks to students and subjects.
+
+A unique constraint prevents duplicate records for the same:
+
+```text
+student + subject + test
+```
+
+Indexes are also created on:
+
+```text
+student_id
+subject_id
+```
+
+to support query performance.
+
+---
+
+## Sample Dataset
+
+The project includes three CSV files:
+
+```text
+data/
+├── students.csv
+├── subjects.csv
+└── marks.csv
+```
+
+The sample dataset contains:
+
+- **147 students**
+- Grades **5th–10th**
+- **4 subjects**
+- **4 tests per subject**
+- Approximately **2,352 mark records**
+
+---
+
+## Setup
+
+### Prerequisites
+
+Install the following:
+
+- Python 3.12
+- MySQL Server 8.0+
+- Git
+
+---
+
+### 1. Clone the Repository
+
+```bash
+git clone <your-repository-url>
+cd student_analytics_cli
+```
+
+---
+
+### 2. Create a Virtual Environment
+
+#### Windows
+
+```cmd
+py -3.12 -m venv venv
+venv\Scripts\activate
+```
+
+#### macOS / Linux
+
+```bash
+python3.12 -m venv venv
+source venv/bin/activate
+```
+
+---
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## MySQL Configuration
+
+### 1. Create the Database
+
+Open MySQL:
+
+```bash
+mysql -u root -p
+```
+
+Create the database:
+
+```sql
+CREATE DATABASE student_analytics CHARACTER SET utf8mb4;
+```
+
+Create a dedicated database user:
+
+```sql
+CREATE USER 'analytics_user'@'localhost'
+IDENTIFIED BY 'your_strong_password';
+```
+
+Grant permissions:
+
+```sql
+GRANT ALL PRIVILEGES
+ON student_analytics.*
+TO 'analytics_user'@'localhost';
+
+FLUSH PRIVILEGES;
+```
+
+---
+
+### 2. Create `.env`
+
+Create a `.env` file in the project root:
+
+```env
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=analytics_user
+DB_PASSWORD=your_strong_password
+DB_NAME=student_analytics
+```
+
+The `.env` file should remain private and should not be committed to GitHub.
+
+---
+
+## Running the Application
+
+### CLI
+
+Start the CLI:
+
+```bash
+python main.py
+```
+
+Select:
+
+```text
+1. Load Data from CSV
+```
+
+This creates the required database tables and loads:
+
+```text
+students.csv
+subjects.csv
+marks.csv
+```
+
+After the data is loaded, you can select any analytics report from the menu.
+
+---
+
+### Streamlit
+
+Start the web application:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+The application will open in your browser.
+
+Use the sidebar to navigate between the available reports.
 
 ---
 
 ## Using Your Own Data
 
-### Sprint 2
+You can replace the sample CSV files with your own data.
 
-Replace the CSVs in `data/` with your own, keeping the same columns:
+### `students.csv`
 
-| File | Required columns |
-|---|---|
-| `students.csv` | `name, roll_number, class_name` |
-| `subjects.csv` | `subject_name` |
-| `marks.csv` | `roll_number, subject_name, test_name, score, max_score, test_date` |
+Required columns:
 
-Then re-run option 1 from the menu. Existing rows (matched on `roll_number` / `subject_name` / student+subject+test combo) are skipped automatically, so it's safe to re-seed after adding new rows.
+```text
+name
+roll_number
+class_name
+```
 
-### Sprint 3
+Example:
 
-Swap in a different UCI-shaped or OULAD-shaped dataset under `data/raw/`, re-run the matching notebooks in `notebooks/` (`feature_eng_*` / `feature_engineering_*` → `model_training_*` / `model_gru_oulad` → `inference_*`) to regenerate `models/*.joblib` / `*.pt` and `data/processed/*.csv`, and the Streamlit pages will pick up the retrained artifacts automatically on next rerun — `src/risk_service.py` always reads whatever's currently on disk, no code changes needed.
+```csv
+name,roll_number,class_name
+Rahul Sharma,101,10th
+Priya Patil,102,10th
+Amit Joshi,103,9th
+```
 
 ---
 
-## Known Gaps (worth knowing before you extend this)
+### `subjects.csv`
 
-- **No automated test suite yet.** No `tests/` directory currently exists in this project — every page and function has been verified manually rather than by an automated suite.
-- **`db/schema_risk.sql` is an empty placeholder.** Sprint 3 doesn't use a database at all — it reads trained model files and processed CSVs directly off disk — so this file exists but has no content yet.
+Required column:
+
+```text
+subject_name
+```
+
+Example:
+
+```csv
+subject_name
+Mathematics
+Science
+English
+Social Science
+```
+
+---
+
+### `marks.csv`
+
+Required columns:
+
+```text
+roll_number
+subject_name
+test_name
+score
+max_score
+test_date
+```
+
+Example:
+
+```csv
+roll_number,subject_name,test_name,score,max_score,test_date
+101,Mathematics,Test 1,82,100,2025-01-10
+101,Science,Test 1,76,100,2025-01-11
+102,Mathematics,Test 1,91,100,2025-01-10
+```
+
+Then run:
+
+```bash
+python main.py
+```
+
+and select:
+
+```text
+1. Load Data from CSV
+```
+
+Existing records are skipped automatically when duplicate constraints are encountered.
+
+---
+
+## Error Handling
+
+The application includes error handling for common situations such as:
+
+- Missing CSV columns
+- Invalid CSV files
+- Missing students
+- Missing data
+- Unknown student references
+- Unknown subject references
+- Duplicate database records
+- MySQL connection errors
+- Invalid CLI input
+- Unexpected application errors
+
+The CLI contains a final error guard so that an unexpected exception does not terminate the entire menu loop.
+
+The Streamlit application displays errors directly in the web interface.
+
+---
+
+## Exporting Reports
+
+### CLI
+
+After generating a report, the CLI asks:
+
+```text
+Export this report? (y/n):
+```
+
+If `y` is selected, the report can be exported as:
+
+```text
+CSV
+PNG
+```
+
+depending on whether the report contains a table and/or chart.
+
+---
+
+### Streamlit
+
+The Streamlit interface provides:
+
+```text
+Download CSV
+Download PNG
+```
+
+buttons for supported reports.
+
+Exported files are saved to:
+
+```text
+reports/
+```
+
+with timestamped filenames in the CLI.
+
+---
+
+## Example Use Cases
+
+This platform can help teachers and academic advisors answer questions such as:
+
+- What is the average score for each subject?
+- Which students have the highest or lowest averages?
+- Which subjects have the highest failure rates?
+- How are scores distributed across grade bands?
+- How is a particular student's performance changing over time?
+- How does a student's performance compare with their class?
+- Which students are in the top percentile?
+- Which subjects are individual students strongest or weakest in?
+- Which students have improved the most?
+- Which students have inconsistent performance?
+- Which students are statistical outliers?
+- How does performance differ between grades?
+- What is the pass rate for each subject?
+- Who are the top performers in each subject?
+
+---
+
+## Future Improvements
+
+Potential future extensions include:
+
+- Automated unit and integration tests
+- Authentication and role-based access
+- Additional statistical analysis
+- More advanced dashboards
+- Database query optimization
+- Automated report scheduling
+- Cloud deployment
+- Student progress notifications
+- Historical performance tracking
+- Additional visualization options
 
 ---
 
 ## License
 
-Internal / educational project — add a license here if this will be shared publicly.
-#   S t u d e n t - R i s k - P r e d i c t i o n - E n g i n e  
- 
+Internal / educational project.
+
+If this project is released publicly, add an appropriate open-source license.
